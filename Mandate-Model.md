@@ -1,0 +1,1 @@
+Mandate model is a model
