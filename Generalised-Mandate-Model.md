@@ -27,10 +27,10 @@ These are the minimal entities required for the Generalised Mandate Model:
   - `startDate`: Defines the start of the validity period for the mandate.
 
 ## Domain
-- **Purpose**: 
+- **Purpose**: The Domain entity represents the target or subject of the mandate, such as a company or organisation, to which the transferred powers apply.
 
-- **Purpose**: Acts as the legal or procedural foundation for the mandate.
-- **Note**: "Can be an attribution of rules from the Jurisdiction or a mandate," clarifying that it relates to the legal grounding of the mandate.
+
+
 
 ### Witness
 - **Purpose**: Observes and verifies the issuance and potentially the execution of the mandate, adding a layer of trust and verification.
