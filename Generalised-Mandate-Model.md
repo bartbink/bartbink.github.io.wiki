@@ -13,20 +13,21 @@ The Mandate entity represents the power or mandate itself. It has at least three
 To ensure that the mandate can be processed by a computer system and to clearly identify the target or subject of the mandate, an additional mandatory entity is defined: Domain. The Domain entity can represent a company, for example, in the case of a CEO's mandate.
 These are the minimal entities required for the Generalised Mandate Model:
 
-##Mandator
+## Mandator
 - **Purpose**: The party that issues the mandate, granting certain powers to another entity.
 
-##Mandatee
+## Mandatee
 - **Purpose**: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
 
-##Mandate
+## Mandate
 - **Purpose**: epresents the power or mandate itself, defining the scope and terms of the transferred authority.
 - **Attributes**:
   - `name`: The name of the mandate, stating the essence of it.
   - `description`: A description of the mandate itself, to be interpreted by a person.
   - `startDate`: Defines the start of the validity period for the mandate.
 
-
+## Domain
+- **Purpose**: 
 
 - **Purpose**: Acts as the legal or procedural foundation for the mandate.
 - **Note**: "Can be an attribution of rules from the Jurisdiction or a mandate," clarifying that it relates to the legal grounding of the mandate.
