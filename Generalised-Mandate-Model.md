@@ -2,23 +2,37 @@ Mandate model is a model
 ![!02 MandateKnowledgeGraph](https://github.com/bartbink/bartbink.github.io/assets/17751851/f3a7e7da-1b1e-4571-9e1d-4a9814a366e9)
 # Generalised Mandate Model
 
-## Interfaces
+The Generalised Mandate Model is designed to represent various types of mandates and transferred powers. Modeling the transfer of power from one person to another requires at least three entities: the person transferring the power (Mandator), the person receiving the power (Mandatee), and an entity representing the power itself (Mandate). This model distinguishes between different types of mandates, such as power of attorney, delegation, signatory rights, and others, by further modeling attributes and additional entities.
+In the UML diagram, the Mandator and Mandatee entities represent the individuals involved in the mandate transfer. These roles are always performed by natural persons, not legal entities. A natural person must agree or sign as either the Mandator or Mandatee. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
 
-### Ground
+The Mandate entity represents the power or mandate itself. It has at least three mandatory attributes:
+* name: The name or title of the mandate, reflecting its essence.
+* description: A detailed description of the mandate, intended for human interpretation.
+* startDate: The date on which the mandate becomes valid and effective.
+
+To ensure that the mandate can be processed by a computer system and to clearly identify the target or subject of the mandate, an additional mandatory entity is defined: Domain. The Domain entity can represent a company, for example, in the case of a CEO's mandate.
+These are the minimal entities required for the Generalised Mandate Model:
+
+## Mandator
+## Purpose: The party that issues the mandate, granting certain powers to another entity.
+
+## Mandatee
+## Purpose: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
+
+## Mandate
+## Purpose: epresents the power or mandate itself, defining the scope and terms of the transferred authority.
+Attributes:
+* name: The name of the mandate, stating the essence of it.
+* description: A description of the mandate itself, to be interpreted by a person.
+* startDate: Defines the start of the validity period for the mandate.
+
+
+
 - **Purpose**: Acts as the legal or procedural foundation for the mandate.
 - **Note**: "Can be an attribution of rules from the Jurisdiction or a mandate," clarifying that it relates to the legal grounding of the mandate.
 
-### Mandator
-- **Purpose**: The party that issues the mandate, granting certain powers to another entity.
-
-### Mandatee
-- **Purpose**: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
-
 ### Witness
 - **Purpose**: Observes and verifies the issuance and potentially the execution of the mandate, adding a layer of trust and verification.
-
-### Subject
-- **Purpose**: Represents the subject matter or domain to which the mandate applies.
 
 ## Classes
 
@@ -28,15 +42,6 @@ Mandate model is a model
 ### Restriction
 - **Purpose**: Acts as a superclass for specific types of restrictions that can be applied to a mandate, ensuring certain limits are respected within the mandate's execution.
 
-### Mandate
-- **Attributes**:
-  - `state`: Status of the mandate (e.g., active, suspended).
-  - `startDate` and `endDate`: Define the validity period of the mandate.
-  - `delegable`: Whether the mandate can be delegated further.
-  - `including responsibility`: Whether responsibilities are included within the mandate.
-  - `joint approval`: Requirement for joint approval in decision-making.
-  - `jointType`: Specifies how joint decisions are made (alone, by all, one of, majority, or at least a certain number).
-  - `number of mandatees`: Indicates how many individuals or entities are designated as Mandatees.
 
 ## Specific Restriction Subclasses
 
