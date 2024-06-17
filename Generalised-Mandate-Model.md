@@ -14,17 +14,17 @@ To ensure that the mandate can be processed by a computer system and to clearly 
 These are the minimal entities required for the Generalised Mandate Model:
 
 **Mandator**
- - **Purpose**: The party that issues the mandate, granting certain powers to another entity.
+ **Purpose**: The party that issues the mandate, granting certain powers to another entity.
 
 **Mandatee**
- - **Purpose**: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
+ **Purpose**: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
 
 **Mandate**
- - **Purpose**: epresents the power or mandate itself, defining the scope and terms of the transferred authority.
- - **Attributes**:
-> name: The name of the mandate, stating the essence of it.
-> description: A description of the mandate itself, to be interpreted by a person.
-> startDate: Defines the start of the validity period for the mandate.
+ **Purpose**: epresents the power or mandate itself, defining the scope and terms of the transferred authority.
+ **Attributes**:
+name: The name of the mandate, stating the essence of it.
+description: A description of the mandate itself, to be interpreted by a person.
+startDate: Defines the start of the validity period for the mandate.
 
 
 
