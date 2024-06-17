@@ -1,4 +1,4 @@
-Mandate model is a model
+
 ![!02 MandateKnowledgeMinimalGraph](https://github.com/bartbink/bartbink.github.io/assets/17751851/1b83897a-58d6-4458-9383-4b8564f334fa)
 
 # Generalised Mandate Model
