@@ -1,5 +1,6 @@
 Mandate model is a model
-![!02 MandateKnowledgeGraph](https://github.com/bartbink/bartbink.github.io/assets/17751851/f3a7e7da-1b1e-4571-9e1d-4a9814a366e9)
+![!02 MandateKnowledgeMinimalGraph](https://github.com/bartbink/bartbink.github.io/assets/17751851/1b83897a-58d6-4458-9383-4b8564f334fa)
+
 # Generalised Mandate Model
 
 The Generalised Mandate Model is designed to represent various types of mandates and transferred powers. Modeling the transfer of power from one person to another requires at least three entities: the person transferring the power (Mandator), the person receiving the power (Mandatee), and an entity representing the power itself (Mandate). This model distinguishes between different types of mandates, such as power of attorney, delegation, signatory rights, and others, by further modeling attributes and additional entities.
