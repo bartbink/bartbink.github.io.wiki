@@ -22,10 +22,15 @@ These are the minimal entities required for the Generalised Mandate Model:
 
 
 ## Mandatee
-- **Purpose**: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
+- **Purpose**: The recipient of the mandate, who is authorized to act by law or on behalf of the Mandator, depending on the context.
+- **Contextual Role**: The mandatee is used for persons that are given certain powers, duties or rights via authority or under the mandate. They are responsible for carrying out the tasks or exercising the rights as stipulated in the mandate.
+- **Importance**: Fundamental for operationalising the mandate, as mandatees are the actors who implement or act upon the terms and conditions set forth.
+
 
 ## Mandate
-- **Purpose**: epresents the power or mandate itself, defining the scope and terms of the transferred authority.
+- **Purpose**: represents the power or mandate itself, naming and describing the scope and terms of the transferred authority.
+- **Contextual Role**: Acts as the central entity in the model, detailing the specifics of the mandate such as its validity period (start and end dates). It serves as the contractual basis between the Mandator (Principal) and Mandatee (Agent or Attorney in fact). Not all kinds of conditions of a mandate can be modelled, these conditions are described and can not be machine interpretable.
+- **Importance**: Fundamental to the functionality of the entire model, as it not only anchors the terms and scope of the delegated powers but also provides the framework within which these powers can be exercised responsibly and legally. It ensures clarity and enforceability of the agreement.
 - **Attributes**:
   - `name`: The name of the mandate, stating the essence of it.
   - `description`: A description of the mandate itself, to be interpreted by a person.
