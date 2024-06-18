@@ -16,7 +16,10 @@ To ensure that the mandate can be processed by a computer system and to clearly 
 These are the minimal entities required for the Generalised Mandate Model:
 
 ## Mandator
-- **Purpose**: The party that issues the mandate, granting certain powers to another entity.
+- **Purpose**: The party that issues the mandate, stating or granting certain powers to the Mandatee.
+- **Contextual Role**: This could be an individual, an individual representing a corporate entity, or an individual representing a governmental body that has the authority to declare or delegate responsibilities and/or rights to another party. The mandator is crucial as the initiator of the mandate's lifecycle.
+- **Importance**: Critical in defining the source of authority for the mandate and **establishing accountability at the beginning of the mandate chain**.
+
 
 ## Mandatee
 - **Purpose**: The recipient of the mandate, who is authorized to act on behalf of the Mandator.
