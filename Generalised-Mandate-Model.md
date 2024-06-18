@@ -37,7 +37,9 @@ These are the minimal entities required for the Generalised Mandate Model:
   - `startDate`: Defines the start of the validity period for the mandate.
 
 ## Domain
-- **Purpose**: The Domain entity represents the target or subject of the mandate, such as a company or organisation, to which the transferred powers apply.
+- **Purpose**: defines what or whom the mandate applies to. The Domain entity can, for instance, represent a company or organisation, to which the transferred powers apply.
+- **Contextual Role**: This is limited to an organisation at this moment, but could represent a range of entities depending on the mandate's nature, such as specific tasks, projects, roles, rights, or physical assets. The domain specifies the scope and focus of the mandate, delineating the boundaries of the mandatee's authority or responsibility.
+- **Importance**: Essential for clarity and specificity in the mandate, as it directs and confines the mandatee’s actions.
 
 
 
