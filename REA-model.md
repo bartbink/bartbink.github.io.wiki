@@ -59,25 +59,27 @@ Let's break down your REA model diagram for the greengrocer example and ensure i
 > Initial:150 apples  
 > Change: +200 apples (indicating the purchase of new stock)  
   
-**Economic Event:** Delivery of 200 apples
-**Agent (Seller):** Wholesaler (role: seller)
-**Agent (Buyer):** Greengrocer (role: buyer)
-**Duality:** Links the delivery event and payment event
-**Payment Event:** Payment of €20.00 to the wholesaler
-**Resource:** Money stock
-> Initial: €1357.75
-> Change: -€20.00 (indicating the payment made)
-
-**Bottom Section: VAT Adjustment**
-Economic Resource:
-General stock: €1337.75
-Stock change: +€1.20 (indicating the VAT return expected)
-Economic Event: Reservation for VAT return
-Agent (VAT Stock): TAX office (role: VAT stock)
-Agent (General Stock): Greengrocer (role: general stock)
-Duality: Links the reservation event with the adjustment in the VAT stock
-Reservation Event: €1.20 reservation from VAT stock to the general stock
-Resource: VAT stock
-Initial: €0.00
-Change: -€1.20 (indicating the reservation of VAT return)
+**Economic Event:** Delivery of 200 apples  
+**Agent (Seller):** Wholesaler (role: seller)  
+**Agent (Buyer):** Greengrocer (role: buyer)  
+**Duality:** Links the delivery event and payment event  
+**Payment Event:** Payment of €20.00 to the wholesaler  
+**Resource:** Money stock  
+> Initial: €1357.75  
+> Change: -€20.00 (indicating the payment made)  
+  
+**Bottom Section: VAT Adjustment**  
+**Economic Resource:**  
+**General stock:**  
+> Initial: €1337.75  
+> Change: +€1.20 (indicating the VAT return expected)  
+  
+**Economic Event:** Reservation for VAT return  
+**Agent (VAT Stock):** TAX office (role: VAT stock)  
+**Agent (General Stock):** Greengrocer (role: general stock)  
+**Duality:** Links the reservation event with the adjustment in the VAT stock  
+**Reservation Event:** €1.20 reservation from VAT stock to the general stock  
+**Resource:** VAT stock  
+> Initial: €0.00  
+> Change: -€1.20 (indicating the reservation of VAT return)  
 
