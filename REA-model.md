@@ -89,25 +89,28 @@ Labeling different money stocks and agents in the REA ecosystem requires clear a
 ### General Principles:  
 
 > Use specific names to clearly identify different money stocks.  
-> Indicate the purpose or nature of each money stock to distinguish them from one another.  
+Indicate the purpose or nature of each money stock to distinguish them from one another.  
+  
 **Examples:**  
   
 > **Cash on Hand:** For physical cash held by the business.  
-> **Bank Account:** For money held in a bank account. If there are multiple bank accounts, use specific names or numbers (e.g., Bank Account 1, Bank Account 2).  
-> **Sales Revenue:** For money received from sales transactions.  
-> **Expense Account:** For money reserved or used for expenses.  
-> **Tax Reserve:** For money set aside for tax payments or expected tax returns.  
-> **Accounts Receivable:** For money owed to the business by customers.  
-> **Accounts Payable:** For money the business owes to suppliers.  
+**Bank Account:** For money held in a bank account. If there are multiple bank accounts, use specific names or numbers (e.g., Bank Account 1, Bank Account 2).  
+**Sales Revenue:** For money received from sales transactions.  
+**Expense Account:** For money reserved or used for expenses.  
+**Tax Reserve:** For money set aside for tax payments or expected tax returns.  
+**Accounts Receivable:** For money owed to the business by customers.  
+**Accounts Payable:** For money the business owes to suppliers.  
+  
 ## Labeling Agents  
 ### General Principles:  
   
 > Use descriptive labels that clearly indicate the role and identity of each agent.  
-> If an agent can have multiple roles (e.g., a person who can be both a buyer and a seller), specify the role in the context of each transaction.  
+If an agent can have multiple roles (e.g., a person who can be both a buyer and a seller), specify the role in the context of each transaction.  
+  
 **Examples:**  
-
-> **Agent (Buyer):** Greengrocer in the context of purchasing apples.
-> **Agent (Seller):** Wholesaler in the context of selling apples.
-> **Agent (Tax Authority):** Tax office involved in tax transactions.
-> **Agent (Customer):** End customer purchasing goods from the greengrocer.
-> **Agent (Supplier):** Supplier providing goods or services to the business.
+  
+> **Agent (Buyer):** Greengrocer in the context of purchasing apples.  
+**Agent (Seller):** Wholesaler in the context of selling apples.  
+**Agent (Tax Authority):** Tax office involved in tax transactions.  
+**Agent (Customer):** End customer purchasing goods from the greengrocer.  
+**Agent (Supplier):** Supplier providing goods or services to the business.  
