@@ -53,23 +53,22 @@ A greengrocer buys a supply of 200 apples from the wholesaler. The stock of the 
 
 Let's break down your REA model diagram for the greengrocer example and ensure it captures the transaction accurately. Here's a step-by-step review:
 
-Diagram Breakdown
-Top Section: Purchase of Apples
+### Diagram Breakdown
+**Top Section: Purchase of Apples**  
+**Economic Resource:**  
+> Initial:150 apples  
+> Change: +200 apples (indicating the purchase of new stock)  
+  
+**Economic Event:** Delivery of 200 apples
+**Agent (Seller):** Wholesaler (role: seller)
+**Agent (Buyer):** Greengrocer (role: buyer)
+**Duality:** Links the delivery event and payment event
+**Payment Event:** Payment of €20.00 to the wholesaler
+**Resource:** Money stock
+> Initial: €1357.75
+> Change: -€20.00 (indicating the payment made)
 
-Economic Resource:
-Initial stock of apples: 150
-Stock change: +200 apples (indicating the purchase of new stock)
-Economic Event: Delivery of 200 apples
-Agent (Seller): Wholesaler (role: seller)
-Agent (Buyer): Greengrocer (role: buyer)
-Duality: Links the delivery event and payment event
-Payment Event: Payment of €20.00 to the wholesaler
-Resource: Money stock
-Initial: €1357.75
-Change: -€20.00 (indicating the payment made)
-Resource Flow: Apples from the wholesaler to the greengrocer, and money from the greengrocer to the wholesaler
-Bottom Section: VAT Adjustment
-
+**Bottom Section: VAT Adjustment**
 Economic Resource:
 General stock: €1337.75
 Stock change: +€1.20 (indicating the VAT return expected)
