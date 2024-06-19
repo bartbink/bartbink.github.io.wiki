@@ -3,7 +3,9 @@
 
 # Generalised Mandate Model
 
-The Generalised Mandate Model is a credential and designed to represent various types of authority, mandates and transferred powers. Modeling the mandate model for stating authority or the transfer of power from one person to another, requires at least three entities: the person transferring the power (Mandator), the person receiving the power (Mandatee), and an entity representing the power itself (Mandate). This model distinguishes between different types of mandates, such as authority, power of attorney, delegation, signatory rights, and others, by further modelling attributes and additional entities.
+The Generalised Mandate Model is a credential and designed to represent various types of authority, mandates and transferred powers. **Modelling any credential requires all information in the credential to be explicit and unambiguous!** This is arguably the mods important rule for semantic modelling of credentials.
+
+Modelling the mandate model for stating authority or the transfer of power from one person to another, requires at least three entities: the person transferring the power (Mandator), the person receiving the power (Mandatee), and an entity representing the power itself (Mandate). This model distinguishes between different types of mandates, such as authority, power of attorney, delegation, signatory rights, and others, by further modelling attributes and additional entities.
 
 In the diagram, the Mandator and Mandatee entities represent the individuals involved in the mandate transfer. These roles are always performed by natural persons, not legal entities. A natural person must agree or sign as either the Mandator or Mandatee. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
 
