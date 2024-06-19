@@ -114,3 +114,8 @@ If an agent can have multiple roles (e.g., a person who can be both a buyer and 
 **Agent (Tax Authority):** Tax office involved in tax transactions.  
 **Agent (Customer):** End customer purchasing goods from the greengrocer.  
 **Agent (Supplier):** Supplier providing goods or services to the business.  
+
+# The REA Graph
+
+![image](https://github.com/bartbink/bartbink.github.io/assets/17751851/4025b053-8c81-4622-8373-f3d83d66ce21)
+
