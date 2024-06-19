@@ -19,17 +19,66 @@ At the heart of each REA model there is usually **a pair of events, linked by** 
 
 This is the basic REA model consisting of the entities needed for recording the minimal information of two linked events, the exchange of two recourses with the same value to the agents. With this model the following advantages can be recognised:  
 
-**1. Comprehensive View of Business Processes:** Unlike traditional accounting models that focus primarily on financial transactions and their impacts on the financial statements, the REA model provides a more holistic view of business events by capturing both the financial and non-financial aspects of business events.
-**2. Event-Oriented Approach:** At the heart of the REA model is its emphasis on events that change resources. This helps in understanding how resources are used in business processes and the roles of various agents (like people or departments) involved in these processes.
-**3. Dual Representation of Every Transaction:** The REA model employs a dual event approach where every transaction is represented by at least two events: one decrementing an economic resource and another incrementing it. This dual nature mirrors the double-entry system of accounting but is modeled in a way that directly reflects the actual business processes.
-**4. Integration and Flexibility:** Since it models economic phenomena (resources, events, agents) rather than just financial outcomes, the REA model can be integrated more easily with other business information systems like ERP systems. This integration supports better data consistency across different departments.
-**5. Adaptability to Various Business Scenarios:** The flexibility of the REA model allows it to be adapted to a wide range of industries and transactions, making it not just limited to accounting but useful in other domains like inventory management, human resources, and supply chain management.
-**6. Scalability and Update Capability:** The model can be scaled up or down based on business needs and is conducive to updates and changes in business processes without requiring a complete redesign of the system.
+**1. Comprehensive View of Business Processes:** Unlike traditional accounting models that focus primarily on financial transactions and their impacts on the financial statements, the REA model provides a more holistic view of business events by capturing both the financial and non-financial aspects of business events.  
+**2. Event-Oriented Approach:** At the heart of the REA model is its emphasis on events that change resources. This helps in understanding how resources are used in business processes and the roles of various agents (like people or departments) involved in these processes.  
+**3. Dual Representation of Every Transaction:** The REA model employs a dual event approach where every transaction is represented by at least two events: one decrementing an economic resource and another incrementing it. This dual nature mirrors the double-entry system of accounting but is modeled in a way that directly reflects the actual business processes.  
+**4. Integration and Flexibility:** Since it models economic phenomena (resources, events, agents) rather than just financial outcomes, the REA model can be integrated more easily with other business information systems like ERP systems. This integration supports better data consistency across different departments.  
+**5. Adaptability to Various Business Scenarios:** The flexibility of the REA model allows it to be adapted to a wide range of industries and transactions, making it not just limited to accounting but useful in other domains like inventory management, human resources, and supply chain management.  
+**6. Scalability and Update Capability:** The model can be scaled up or down based on business needs and is conducive to updates and changes in business processes without requiring a complete redesign of the system.  
 
-These features make the REA model particularly powerful for organizations looking to have a database that does more than just comply with accounting standards but also aids in comprehensive business process management.
+These features make the REA model particularly powerful for organizations looking to have a database that does more than just comply with accounting standards but also aids in comprehensive business process management.  
 
-A clearer picture is shown below when two events are recorded.
+A typical REA model transaction involving the delivery and payment events, along with the associated agents and resources is drawn below: 
 
 ![image](https://github.com/bartbink/bartbink.github.io/assets/17751851/12612d27-60d2-40ce-b3ee-48f2dfe4d910)
 
+### Agents:
+
+Agent 1 and Agent 2 represent the entities involved in the transaction. For instance, Agent 1 could be the seller (store), and Agent 2 could be the buyer (customer).  
+### Events:
+
+**Delivery Event:** This event represents the transfer of the Inventory Resource (e.g., Coca-Cola) from the seller to the buyer.  
+**Payment Event:** This event represents the transfer of the Money Resource (cash or credit) from the buyer to the seller.
+### Resources:
+
+**Inventory Resource:** This represents the goods being exchanged (e.g., a bottle of Coca-Cola).  
+**Money Resource:** This represents the payment for the goods.  
+### Duality:
+
+The Duality relationship links the Delivery Event and the Payment Event, indicating that these events are economically related and part of the same transaction.  
+## An example of a grocer buying a supply of apples and making a tax reservation.
+A greengrocer buys a supply of 200 apples from the wholesaler. The stock of the greengrocer grows from 150 apples to 350 apples. The price paid for the 200 apples is 20 euro incl tax. So the EURO stock goes from €1357.75 to €1337.75. But then, the greengrocer needs to adjust his TAX reservation. The current reservation is still €0.00. As he paid the wholesaler €20.00 with 6% VAT, he expects a tax return of €1.20. So from his TAX reservation stock he initiates a reservation event for €1.20 to his general EURO stock.  
+
+![image](https://github.com/bartbink/bartbink.github.io/assets/17751851/66c425c8-25b3-4c89-a417-f5f3a94d9bb5)
+
+Let's break down your REA model diagram for the greengrocer example and ensure it captures the transaction accurately. Here's a step-by-step review:
+
+Diagram Breakdown
+Top Section: Purchase of Apples
+
+Economic Resource:
+Initial stock of apples: 150
+Stock change: +200 apples (indicating the purchase of new stock)
+Economic Event: Delivery of 200 apples
+Agent (Seller): Wholesaler (role: seller)
+Agent (Buyer): Greengrocer (role: buyer)
+Duality: Links the delivery event and payment event
+Payment Event: Payment of €20.00 to the wholesaler
+Resource: Money stock
+Initial: €1357.75
+Change: -€20.00 (indicating the payment made)
+Resource Flow: Apples from the wholesaler to the greengrocer, and money from the greengrocer to the wholesaler
+Bottom Section: VAT Adjustment
+
+Economic Resource:
+General stock: €1337.75
+Stock change: +€1.20 (indicating the VAT return expected)
+Economic Event: Reservation for VAT return
+Agent (VAT Stock): TAX office (role: VAT stock)
+Agent (General Stock): Greengrocer (role: general stock)
+Duality: Links the reservation event with the adjustment in the VAT stock
+Reservation Event: €1.20 reservation from VAT stock to the general stock
+Resource: VAT stock
+Initial: €0.00
+Change: -€1.20 (indicating the reservation of VAT return)
 
