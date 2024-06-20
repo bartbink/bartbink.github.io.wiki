@@ -1,4 +1,4 @@
-This Wiki is for my thoughts on a few things, starting with some credentials for wallets.
+This Wiki is for my thoughts on a few things, starting with some credentials for wallets and the REA accounting model.
 
 So far I have two models:
 * [Mandate Model](https://github.com/bartbink/bartbink.github.io/wiki/Mandate-Model)
