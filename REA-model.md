@@ -49,7 +49,7 @@ The Duality relationship links the Delivery Event and the Payment Event, indicat
 ## An example of a grocer buying a supply of apples and making a tax reservation.
 A greengrocer buys a supply of 200 apples from the wholesaler. The stock of the greengrocer grows from 150 apples to 350 apples. The price paid for the 200 apples is 20 euro incl tax. So the EURO stock goes from €1357.75 to €1337.75. But then, the greengrocer needs to adjust his TAX reservation. The current reservation is still €0.00. As he paid the wholesaler €20.00 with 6% VAT, he expects a tax return of €1.20. So from his TAX reservation stock he initiates a reservation event for €1.20 to his general EURO stock.  
 
-
+![image](https://github.com/bartbink/bartbink.github.io/assets/17751851/402d28e4-813d-4caa-8138-e8ab0e6c0322)
 
 Let's break down the REA model diagram for the greengrocer example and ensure it captures the transaction accurately. Here's a step-by-step review:
 
