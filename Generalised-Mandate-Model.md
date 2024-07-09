@@ -88,8 +88,3 @@ These are the minimal entities required for the Generalised Mandate Model:
 - **Mandate to Document**: Mandate is defined in zero or more Documents.
 - **Mandate to Mandatee**: Mandate is designated for one or more Mandatees.
 - **Subject to Restriction**: Subjects can have zero or more Restrictions.
-
-## Styling
-- **Background Color**: Light yellow for visual clarity.
-- **Arrow Color**: Sea green, distinguishing relationships visually.
-- **Border Color**: Dark red, providing a visual boundary and emphasis.
