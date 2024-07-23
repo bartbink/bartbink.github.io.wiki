@@ -1,7 +1,8 @@
 
-![!02 MandateKnowledgeMinimalGraph](https://github.com/bartbink/bartbink.github.io/assets/17751851/1b83897a-58d6-4458-9383-4b8564f334fa)
+![image](https://github.com/user-attachments/assets/07f18da7-2801-4712-9c90-fa9cc25658f2)
 
-# Generalised Mandate Model
+
+# Full Mandate model with restrictions
 
 The Generalised Mandate Model defines a credential and designed to represent various types of authority, mandates and transferred powers. **Modelling any credential requires all information in the credential to be explicit and unambiguous!** This is arguably the mods important rule for semantic modelling of credentials.
 
