@@ -18,19 +18,37 @@ This model is crafted to provide a robust framework for understanding and implem
 * **Note:** Indicates that the ground can relate to legal attributions from the jurisdiction or specific mandates, providing the necessary legal underpinning.  
   
 ## Mandator
+* **Purpose:** The entity that initiates the mandate, conferring specific powers to another entity.
+* **Importance:** Critical as the source of authority and responsibility in the delegation process.
 
 ## Mandatee
+* **Purpose:** The recipient of the mandate, who is empowered to act on behalf of the Mandator.
+* **Importance:** Central to the mandate’s implementation, as they carry out the actions or decisions as authorised.
 
 ## Witness
+* **Purpose:** Ensures the integrity of the mandate's issuance and execution by observing and verifying the processes involved.
+* **Importance:** Adds a layer of trust and legal validation, crucial in formal or highly regulated environments.
 
 ## Subject
+* **Purpose:** Defines the specific domain or scope to which the mandate applies, such as a particular project, role, or set of responsibilities.
+* **Importance:** Essential for delineating the boundaries and applicability of the mandate.
 
 # Classes
 ## Mandate
+* **Purpose:** The Mandate class is designed to encapsulate all the essential details and conditions under which specific authority is granted from one party to another. This includes defining the scope of the authority, the conditions under which it can be exercised, and the timeframe during which the authority remains valid. It essentially serves as a formal agreement or contract that outlines the roles, responsibilities, and limitations of both the Mandator and the Mandatee.
+* **Importance:**
+**Central Framework:** The Mandate acts as the core structural element of the model, integrating all other components and ensuring that the transfer of authority is well-documented and legally enforceable.
+**Clarity and Enforceability:** By clearly stating the start and end dates, the scope of delegated powers, whether the powers can be further delegated, and how responsibilities are to be handled, the Mandate ensures that all parties involved have a clear understanding of their roles and the limitations of their authority. This clarity is crucial for avoiding disputes and ensuring smooth operations.
+**Legal Compliance:** The Mandate ensures that the delegation of powers adheres to applicable laws and regulations, which is crucial for its validity and effectiveness in legal contexts.
+**Flexibility and Adaptability:** With attributes like jointType and number of mandatees, the Mandate allows for flexible configurations of how authority is shared and exercised among multiple parties, adapting to various organizational and legal needs.
 
 ## Document
+* **Purpose:** Houses the official documentation and terms of the mandate.
+* **Importance:** Provides a formal record that can be referenced for details, obligations, and conditions set within the mandate.
 
 ## Restriction
+* **Purpose:** A superclass for various types of limitations that can be imposed on a mandate to ensure it operates within defined parameters.
+* **Importance:** Ensures compliance and prevents misuse of the powers granted.
 
 # Specific Restriction Subclasses
 ## Financial Restriction
