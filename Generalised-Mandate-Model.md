@@ -42,3 +42,8 @@ These are the minimal entities required for the Generalised Mandate Model:
 - **Purpose**: defines what or whom the mandate applies to. The Domain entity can, for instance, represent a company or organisation, to which the transferred powers apply.
 - **Contextual Role**: This is limited to an organisation at this moment, but could represent a range of entities depending on the mandate's nature, such as specific tasks, projects, roles, rights, or physical assets. The domain specifies the scope and focus of the mandate, delineating the boundaries of the mandatee's authority or responsibility.
 - **Importance**: Essential for clarity and specificity in the mandate, as it directs and confines the mandatee’s actions.
+
+## Relationships
+- **Mandate to Mandator**: Mandate is provided by one or more Mandators.
+- **Mandate to Mandatee**: Mandate is designated for one or more Mandatees.
+- **Mandate to Domain**: Mandate applies to one or more Domains.
