@@ -4,11 +4,9 @@
 
 # Full Mandate model with restrictions
 
-The Generalised Mandate Model defines a credential and designed to represent various types of authority, mandates and transferred powers. **Modelling any credential requires all information in the credential to be explicit and unambiguous!** This is arguably the mods important rule for semantic modelling of credentials.
+Elaborating on the General Mandate model, this comprehensive model encapsulates the full spectrum of components and relationships involved in the creation, execution, and oversight of mandates. The model is designed to ensure clear understanding and enforceability of mandates in various legal, financial, and organizational contexts. Below is a detailed explanation of each component and their roles in the mandate process. 
 
-Modelling the mandate model for stating authority or the transfer of power from one person to another, requires at least three entities: the person transferring the power (Mandator), the person receiving the power (Mandatee), and an entity representing the power itself (Mandate). This model distinguishes between different types of mandates, such as authority, power of attorney, delegation, signatory rights, and others, by further modelling attributes and additional entities.
-
-In the diagram, the Mandator and Mandatee entities represent the individuals involved in the mandate transfer. These roles are always performed by natural persons, not legal entities. A natural person must agree or sign as either the Mandator or Mandatee. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
+In the diagram, the Mandator, Mandatee and Mandate entities represent the individuals involved in the mandate transfer. These roles are always performed by natural persons, not legal entities. A natural person must agree or sign as either the Mandator or Mandatee. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
 
 The Mandate entity represents the power or mandate itself. It has at least three mandatory attributes:
 * name: The name or title of the mandate, reflecting its essence.
