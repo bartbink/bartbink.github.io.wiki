@@ -6,7 +6,16 @@
 
 Elaborating on the General Mandate model, this comprehensive model encapsulates the full spectrum of components and relationships involved in the creation, execution, and oversight of mandates. The model is designed to ensure clear understanding and enforceability of mandates in various legal, financial, and organizational contexts. Below is a detailed explanation of each component and their roles in the mandate process. 
 
-In the diagram, the Mandator, Mandatee and Mandate entities represent the individuals involved in the mandate transfer. These roles are always performed by natural persons, not legal entities. A natural person must agree or sign as either the Mandator or Mandatee. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
+In the diagram, the Mandator, Mandatee, Domain and Mandate entities are expanded with other entities that are optional to use, to be able to describe an elaborate mandate in a model, so it can be interpreted by the Wallet.  
+  
+  
+# Interfaces
+## Ground
+* **Purpose:** Serves as the foundational legal or procedural basis for the mandate.
+* **Importance:** Critical for ensuring that the mandate is legally valid and enforceable. The Ground establishes the mandate’s legitimacy, aligning it with relevant laws and regulations, which is essential for its acceptance and recognition in legal proceedings and practical applications.
+* **Note:** Indicates that the ground can relate to legal attributions from the jurisdiction or specific mandates, providing the necessary legal underpinning.  
+  
+
 
 The Mandate entity represents the power or mandate itself. It has at least three mandatory attributes:
 * name: The name or title of the mandate, reflecting its essence.
