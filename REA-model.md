@@ -1,3 +1,4 @@
+![image](https://github.com/bartbink/bartbink.github.io/assets/17751851/5263848f-2178-4c04-83b2-63ff7a4def6c)
 # The REA model
 The REA model gets rid of many accounting objects that are not necessary in the computer age. Most visible of these are debits and credits, double-entry bookkeeping disappears in an REA system. Many general ledger accounts also disappear, at least as persistent objects; e.g., accounts receivable or accounts payable. The computer can generate these accounts in real time using source document records. They become views on the data.
 
