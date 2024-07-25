@@ -105,5 +105,265 @@ The primary elements and their relationships are described below:
 
 The J-son draft is not yet in J-son LD, but in J-son for now.
 
-
+```json
+{
+  "$schema": "http://json-schema.org/draft-7/schema#",
+  "title": "EU - UBO Credentials of person",
+  "description": "Schema for EU credentials of a person -  EWC WP3",
+  "type": "object",
+  "properties": {
+    "issuer_name": {
+      "description": "Name of issuer from the MS that issued the attestation",
+      "type": "string"
+    },
+    "issuer_id": {
+      "description": "LPID Id of the issuing authority. (Business register identifier for BRIS)",
+      "type": "string"
+    },
+    "issuer_country": {
+      "description": "Alpha-2 country code, as defined in ISO 3166-1, of the issuing country or territory.",
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 2
+    },
+    "issuance_date": {
+      "description": "Date and possibly time of issuance",
+      "type": "string",
+      "format": "date-time"
+    },
+    "expiry_date": {
+      "description": "Date and possibly time of LPID expiration",
+      "type": "string",
+      "format": "date-time"
+    },
+    "authentic_source_id": {
+      "description": "LPID Id of the issuing authority. (Business register identifier for BRIS)",
+      "type": "string"
+    },
+    "authentic_source_name": {
+      "description": "Name of issuer from the MS that issued the LPID instance",
+      "type": "string"
+    },
+    "credentialSubject": {
+      "description": "Attributes Beneficial Owner Details",
+      "type": "object",
+      "properties": {
+       "beneficialOwner": {
+          "description": "will follow",
+          "$ref": "#/$defs/NaturalPerson"
+        },
+        "ofLPID": {
+          "description": "will follow",
+          "$ref": "#/$defs/LPID"
+        },
+        "registrationDate": {
+          "description": "Date of registration",
+          "type": "string",
+          "format": "date"
+        },
+        "inactiveDate": {
+          "description": "Date of inactivation",
+          "type": "string",
+          "format": "date"
+        },
+        "lastChangeDate": {
+          "description": "Date of last change",
+          "type": "string",
+          "format": "date"
+        },
+        "natureAndExtentOfInterest": {
+          "description": "Nature and extent of interest held",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/NatureAndExtentOfInterest"
+          }
+        },
+        "ownershipType": {
+          "description": "Type of ownership",
+          "type": "string",
+          "enum": ["direct", "indirect", "both"]
+        },
+        "legalIntermediaries": {
+          "description": "Legal intermediaries",
+          "type": "string"
+        },
+        "ownershipStructure": {
+          "description": "Ownership structure",
+          "type": "string"
+        },
+        "PEPStatus": {
+          "description": "PEP status",
+          "type": "string"
+        },
+        "specificMention": {
+          "description": "Specific mention",
+          "type": "boolean"
+        },
+        "registrationComments": {
+          "description": "Registration comments",
+          "type": "string"
+        },
+        "registrationDocuments": {
+          "description": "Registration documents",
+          "type": "string"
+        }
+      },
+      "required": [
+        "beneficialOwner",
+        "ofLPID",
+        "registrationDate",
+        "natureAndExtentOfInterest",
+        "ownershipType"
+      ]
+    },
+    "credentialStatus": {
+      "description": "Defines suspension and/or revocation details for the issued credential. Further redefined by the type extension",
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "Exact identity for the credential status",
+          "type": "string",
+          "format": "uri"
+        },
+        "type": {
+          "description": "Defines the revocation type extension",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ]
+    },
+    "credentialSchema": {
+      "description": "One or more schemas that validate the Verifiable Credential.",
+      "anyOf": [
+        {
+          "$ref": "#/$defs/credentialSchema"
+        },
+        {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/credentialSchema"
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "credentialSubject",
+    "credentialStatus",
+    "credentialSchema",
+    "issuer_name",
+    "issuer_id",
+    "issuer_country",
+    "issuance_date",
+    "expiry_date",
+    "authentic_source_id",
+    "authentic_source_name"
+  ],
+  "$defs": {
+    "credentialSchema": {
+      "description": "Contains information about the credential schema on which the issued credential is based",
+      "type": "object",
+      "properties": {
+        "id": {
+          "description": "References the credential schema stored on the Trusted Schemas Registry (TSR) on which the Verifiable Authorisation is based on",
+          "type": "string",
+          "format": "uri"
+        },
+        "type": {
+          "description": "Defines credential schema type",
+          "type": "string",
+          "enum": [
+            "FullJsonSchemaValidator2021"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "type"
+      ]
+    },
+    "NaturalPerson": {
+      "type": "object",
+      "properties": {
+        "dateOfBirth": {
+          "type": "string",
+          "format": "date"
+        },
+        "placeOfBirth": {
+          "type": "string"
+        },
+        "citizenship": {
+          "type": "string"
+        },
+        "residency": {
+          "type": "string"
+        },
+        "domicile": {
+          "type": "string"
+        },
+        "tin": {
+          "type": "string"
+        },
+        "naturalPersonNumber": {
+          "type": "string"
+        },
+        "identificationDocumentNumber": {
+          "$ref": "#/$defs/IdentificationDocument"
+        },
+        "isAlive": {
+          "type": "boolean"
+        },
+        "firstNames": {
+          "type": "string"
+        },
+        "surname": {
+          "type": "string"
+        }
+      },
+      "required": ["dateOfBirth", "firstNames", "surname"]
+    },
+    "LPID": {
+      "type": "object",
+      "properties": {
+        "EUID": {
+          "type": "string"
+        },
+        "StatutoryName": {
+          "type": "string"
+        }
+      },
+      "required": ["EUID", "StatutoryName"]
+    },
+    "NatureAndExtentOfInterest": {
+      "type": "object",
+      "properties": {
+        "natureOfInterestHeld": {
+          "type": "string",
+          "enum": ["control through ownership", "voting rights", "senior management position", "other means"]
+        },
+        "extent": {
+          "type": "number"
+        },
+        "extentDescription": {
+          "type": "string"
+        }
+      },
+      "required": ["natureOfInterestHeld", "extent"]
+    },
+    "IdentificationDocument": {
+      "type": "object",
+      "properties": {
+        "IDDocumentType": {
+          "type": "string",
+          "enum": ["ID", "passport", "driverslicence"]
+        }
+      },
+      "required": ["IDDocumentType"]
+    }
+  }
+}
+````
 
