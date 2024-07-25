@@ -14,6 +14,8 @@ The provided diagram outlines draft version of the EWC-UBO Credential model for 
 * **Should the NPID be used in the UBO?**. The Natural person referred to in the UBO credential should not be directly linked to the NPID of that person, because causes dependency where you don't want it.
 * The BORIS model **doesn't allow multiple companies** to be connected to the Natural Person. To overcome this, the CredentialSubject should be a split into CredentialSubject and LPID a separate entities.
 * BORIS uses the entity Physical Person where EWC uses Natural Person.
+* `legallntermediaries` and `ownershipStructure` both reference a string. This results in informal descriptions.
+* The model does not accommodate the non disclosure of minors.
 * What is the naming convention of credentials?
 
 
@@ -39,12 +41,12 @@ The primary elements and their relationships are described below:
    - Represents the subject of the credential.
    - **Attributes:**
      - `BeneficialOwner`: Represents the beneficial owner.
-     - `ofLPID`: Linked Party Identifier.
+     - `ofLPID`: The Company of the beneficial owner.
      - `registrationDate`: Date of registration.
      - `inactiveDate`: Date of inactivity.
      - `lastChangeDate`: Date of last change.
      - `natureAndExtentOfInterest`: Array describing the nature and extent of interest.
-     - `ownershipType`: Enum indicating the type of ownership (direct, indirect, both).
+     - `ownershipType`: Enumeration to choose the type of ownership (direct, indirect, both).
      - `legallntermediaries`: Legal intermediaries involved.
      - `ownershipStructure`: Structure of ownership.
      - `PEPStatus`: Politically Exposed Person status.
@@ -58,7 +60,7 @@ The primary elements and their relationships are described below:
    - Describes the nature and extent of the interest held by the beneficial owner.
    - **Attributes:**
      - `natureOfIterestHeld`: Enum indicating the nature of interest (control through ownership, voting rights, senior management position, other means).
-     - `extent`: Float indicating the extent of the interest.
+     - `extent`: Float indicating the extent of the interest. This differs from some registers that register the extent in bracketed values.The advantage of a float is it is precise and accommodates all value limits. Some member states use 10% where others use 25% brackets.
      - `extentDescription`: Description of the extent.
 
 4. **LPID**
