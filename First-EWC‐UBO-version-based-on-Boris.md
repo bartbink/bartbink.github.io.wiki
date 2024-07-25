@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/7b4045d1-9328-4a90-8c6c-c197e2abd1d0)
 
 
-The provided diagram outlines draft version of the EWC-UBO Credential model for the sharing of Ultimate Beneficial Owners (UBOs) within an entity. The model covers the key elements required according to BORIS. The visual layout is easy to understand (for me at least), providing a solid foundation for implementation in a registration system.  
+The provided diagram outlines draft version of the EWC-UBO Credential model for the sharing of Ultimate Beneficial Owners (UBOs) within an entity. The model covers the key elements required according to BORIS. The visual layout is easy to understand (for me at least).  
   
 * The credential layout is based on the Company Certificate credential provided as a first draft.
 * The Credential entities and relations are inspired by BORIS. The attribute notation is/should be conform the EU Core Vocabularies.
