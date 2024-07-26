@@ -2,12 +2,14 @@
 ![image](https://github.com/user-attachments/assets/ffc7ebd3-31b7-481b-a986-6c2d003c9c62)
 
 
-The provided diagram outlines draft version of the EWC-UBO Credential model for the sharing of Ultimate Beneficial Owners (UBOs) within an entity. The model covers the key elements required according to BORIS. The visual layout is easy to understand (for me at least).  
+The provided diagram outlines **draft** version of the EWC-UBO Credential model for the sharing of Ultimate Beneficial Owners (UBOs) within an entity. The model covers the key elements required according to BORIS. The visual layout is easy to understand (for me at least).  
+The goal here was to first get the Credential Dfined. In a next iteration namespaces will be added and a serialisation to JSONLD.
   
 * The credential layout is based on the Company Certificate credential provided as a first draft.
 * The Credential entities and relations are inspired by BORIS. The attribute notation is/should be conform the EU Core Vocabularies.
 
 ## Concerns:
+* This needs to be extended with namespaces and translated into JsonLD.
 * The **credential layout** is copied from the first draft of Company Credential. The layout needs to be verified to be according the ARF.
 * **All attributes**, also the metadata attributes need to follow <mark>EU Core Vocabulary definitions</mark> where possible.
 * **A credential can be composed of other credentials**, like the LPID in this case.
