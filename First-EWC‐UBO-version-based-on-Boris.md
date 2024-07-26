@@ -9,7 +9,7 @@ The provided diagram outlines draft version of the EWC-UBO Credential model for 
 
 ## Concerns:
 * The **credential layout** is copied from the first draft of Company Credential. The layout needs to be verified to be according the ARF.
-* **All attributes**, also the metadata attributes need to follow ==EU Core Vocabulary definitions== where possible.
+* **All attributes**, also the metadata attributes need to follow <mark>EU Core Vocabulary definitions</mark> where possible.
 * **A credential can be composed of other credentials**, like the LPID in this case.
 * **Should the NPID be used in the UBO?**. The Natural person referred to in the UBO credential should not be directly linked to the NPID of that person, because causes dependency where you don't want it.
 * The BORIS model **doesn't allow multiple companies** to be connected to the Natural Person. To overcome this, the CredentialSubject should be a split into CredentialSubject and LPID a separate entities.
