@@ -29,7 +29,7 @@ This model is crafted to provide a robust framework for understanding and implem
 * **Purpose:** Ensures the integrity of the mandate's issuance and execution by observing and verifying the processes involved.
 * **Importance:** Adds a layer of trust and legal validation, crucial in formal or highly regulated environments.
 
-## Subject
+## Subject (change to Domain)
 * **Purpose:** Defines the specific domain or scope to which the mandate applies, such as a particular project, role, or set of responsibilities.
 * **Importance:** Essential for delineating the boundaries and applicability of the mandate.
 
