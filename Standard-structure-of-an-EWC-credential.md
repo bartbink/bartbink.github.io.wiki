@@ -9,7 +9,8 @@ JSON-LD provides all the benefits of regular JSON with the added advantages of s
 
 ## Example: LPID credential
 
-`{
+```json
+{
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "title": "EWC - Legal PID",
     "description": "Schema for Legal PID - EWC WP3",
@@ -130,4 +131,4 @@ JSON-LD provides all the benefits of regular JSON with the added advantages of s
         }
     }
 }
-`
+```
