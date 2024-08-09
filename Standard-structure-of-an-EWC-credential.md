@@ -57,11 +57,9 @@ This is an example of the LPID credential with the `CredentialSubject` in Json-L
                   "@id" : "http://kvk.nl/data/ODI#EUID",
                   "@type" : "http://www.w3.org/2001/XMLSchema#ID"
                          },
-                "label" : {
-                  "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
-                         },
+                "label" : {"@id" : "http://www.w3.org/2000/01/rdf-schema#label"},  
             "id": "ODI:b81d8d28-9de1-4f1b-b2b3-e64d56b50a03",
-            "rdf:type" : {"@id" : "ODI:LPID"},
+            "type" : {"@id" : "ODI:LPID"},
             "EUID" : "NL-NHR.67435955",
             "rdfs:label" : "Example B.V.",
         },
