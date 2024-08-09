@@ -9,6 +9,8 @@ JSON-LD provides all the benefits of regular JSON with the added advantages of s
 
 ## Example: LPID credential
 
+This is an example of the LPID credential with the `CredentialSubject` in Json-LD. 
+
 ```json
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -48,18 +50,22 @@ JSON-LD provides all the benefits of regular JSON with the added advantages of s
             "description": "Name of issuer from the MS that issued the ODI instance",
             "type": "string"
         },
+# LPID itself
         "credentialSubject": {
             "@context": {
-                "id": "@id",
-                "type": "@type",
-                "legal_person_id": "http://schema.org/identifier",
-                "legal_person_name": "http://schema.org/name"
-            },
-            "id": "https://example.com/legalPerson/123456",
-            "type": "LegalEntity",
-            "legal_person_id": "EUID-1234567890",
-            "legal_person_name": "Example Legal Entity Name"
+                "EUID" : {
+                  "@id" : "http://kvk.nl/data/ODI#EUID",
+                  "@type" : "http://www.w3.org/2001/XMLSchema#ID"
+                         },
+                "label" : {
+                  "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+                         },
+            "id": "ODI:b81d8d28-9de1-4f1b-b2b3-e64d56b50a03",
+            "rdf:type" : {"@id" : "ODI:LPID"},
+            "EUID" : "NL-NHR.67435955",
+            "rdfs:label" : "Example B.V.",
         },
+# end of LPID itself
         "credentialStatus": {
             "description": "Defines suspension and/or revocation details for the issued credential. Further redefined by the type extension",
             "type": "object",
