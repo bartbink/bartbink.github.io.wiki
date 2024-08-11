@@ -1,4 +1,6 @@
-This Wiki is for my thoughts on a few things, starting with some credentials for wallets and the REA accounting model.
+This Wiki is for my thoughts on a few things, starting with some credentials for wallets and the REA accounting model.  
+
+Ass you know, ***half the solution is understanding the problem***. To understand an information flow problem, I break it down to a model, actually two models. One is the model of the information itself and its place in the (eco)system. The other model is the process model (also information by the way), it shows the way the information flows. Iterating between the two gives a pretty good understanding go the problem. 
 
 So far I have these models:
 * [Credential schema](https://github.com/bartbink/bartbink.github.io/wiki/Standard-structure-of-an-EWC-credential)  
