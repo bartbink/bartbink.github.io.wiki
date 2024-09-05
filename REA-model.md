@@ -14,7 +14,7 @@ There is a separate REA model for each business process in the company. A busine
 
 At the heart of each REA model there is usually **a pair of events, linked by** an exchange relationship, typically referred to as **the "duality" relation. One of these events usually represents a resource being given away or lost, while the other represents a resource being received or gained.** For example, in the sales process, one event would be "sales"—where goods are given up—and the other would be "cash receipt", where cash is received. These two events are linked: a cash receipt occurs in exchange for a sale, and vice versa. The duality relationship can be more complex, e.g., in the manufacturing process, it would often involve more than two events (see Dunn et al. [2004] for examples).
 
-##The basic REA model
+## The basic REA model
 
 ![image](https://github.com/bartbink/bartbink.github.io/assets/17751851/5263848f-2178-4c04-83b2-63ff7a4def6c)
 
