@@ -21,9 +21,10 @@ Additionally, a class can be divided into subclasses based on different characte
 
 To illustrate, let’s consider a bridge in the Netherlands. The bridge is a realized entity because it physically exists in the landscape. It is also a technical entity, rather than a functional one. Lastly, it is classified as an object, not an activity. 
 
-This chapter explores several advanced concepts that are crucial for creating robust and flexible models: the distinctions between Functions, Roles, and Activities, and the nuanced use of relational expressions such as "can have," "shall have," and "has." These concepts, inspired by the Gellish modeling method, can be applied in modern ontology frameworks using RDF(S) and SHACL.
-## Functions, Roles, and Activities
-Understanding the differences between functions, roles, and activities is crucial for accurate modeling of complex systems.
+For the top of the hierarchy we will explore several axioms. These are advanced concepts that are crucial for creating robust and flexible models: the distinctions between Functions, Roles, and Activities and Processes, and the nuanced use of relational expressions such as "can have," "shall have," and "has." These concepts can be applied in modern ontology frameworks using RDF(S) and SHACL.
+
+## Functions and Roles
+Understanding the differences between functions and roles is crucial for accurate modelling of complex systems.
 ### Function
 A function is an inherent capability or intended purpose of an object, typically expressed as a combination of a verb and a noun. It represents what the object is designed to do or is capable of doing by its very nature. Functions are permanent, intrinsic characteristics of an object that are closely tied to its classification.
 **Example:**
@@ -46,6 +47,7 @@ ex:PumpRole rdfs:subClassOf ex:Role .
 ex:Pump101 ex:hasRole ex:FeedPump ;
     ex:inProcess ex:FeedingProcess1 .
 ```
+## Activity and Process
 ### Activity
 An activity is something that happens or is done, representing a process, action, or occurrence. It can involve various objects playing different roles. Activities are often decomposable into sub-activities and can be part of larger processes.
 **Example:**
