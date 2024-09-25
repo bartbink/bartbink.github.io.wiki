@@ -1,6 +1,21 @@
 # Advanced Concepts in Information Modeling
 ## Introduction
-In the realm of information modeling, precision and clarity are paramount. This chapter explores several advanced concepts that are crucial for creating robust and flexible models: the distinctions between Functions, Roles, and Activities, and the nuanced use of relational expressions such as "can have," "shall have," and "has." These concepts, inspired by the Gellish modeling method, can be applied in modern ontology frameworks using RDF(S) and SHACL.
+In the realm of information modeling, precision and clarity are paramount. How do we model physical objects, activities, processes and evens? It is not comprehensive but covers classification, relationships, processes and activities. Also geometric and spatial information capturing. There is one important rule and that is that all information is defined once and reused multiple times by reference to the first mention.
+This is achieved by making use of a class hierarchy where a subclass inherits characteristics of the whole superclass tree above it. This is the Classification Hierarchy.
+we will use a hierarchical structure for classifying objects. Every individual object must be classified by a concept from a class in the Classification Hierarchy. This allows for inheritance of properties and relationships from more general classes to more specific ones.
+
+There are more hierarchies than the classification hierarchy, we will discuss:
+* property hierarchy: Properties, including relationships between classes, themselves can be organised hierarchically. This is the next important hierarchy besides the classification hierarchy.
+* composition hierarchy. Objects can be decomposed into parts, creating a hierarchical structure.
+* processes and activities. Processes and activities are modeled hierarchically, with higher-level processes decomposed into sub-processes or activities. This is also a decomposition hierarchy.
+* sequential hierarchy. sequential in time, order of things, activities and processes.
+
+# Classification Hierarchy
+Take tis one step at a time. Analogue to the classification of life, where humans can be defined al the way to the root "life", other objects like a pump (we will use pump a lot as a starting point and example) can be defined all the way back to the root class. This means we nee some root class followed by some distinct classes that kickstarts the hierarchy. The top of the hierarchy is a long debated issue and knows a lot of different, often philosophical, root classes. Here we will be practical, and introduce classes as we need them, giving them a place in the hierarchy according to their definition and properties.
+Now this is important, properties are inherited through the classification hierarchy. This means that when defining a property, it must be placed as high in the hierarchy as possible to avoid defining the same property twice. So the classification hierarchy is actually a way of bookkeeping properties. That is why the definition of a class is so important.
+Also a class can be divided into subclasses on different characteristics, this means that classes should be distinct from one and other in the same devision criterium. They can overlap in other devisions. An example is how to classify "entity": it can be classified as a technical entity or functional entity. An other way is a planned entity or realised entity. Yet another way to subclass entity is object and activity. These three ways distinct between the two devisions, but not between the different ways of subclassing. This is because the subclassing is done over different dimensions. These dimensions can overlap. Let's take a bridge in The Netherlands as an example. The bridge is a realised entity as it is really in the landscape. it is also a technical entity, not a functional one. and last it is an object and not an activity. 
+
+This chapter explores several advanced concepts that are crucial for creating robust and flexible models: the distinctions between Functions, Roles, and Activities, and the nuanced use of relational expressions such as "can have," "shall have," and "has." These concepts, inspired by the Gellish modeling method, can be applied in modern ontology frameworks using RDF(S) and SHACL.
 ## Functions, Roles, and Activities
 Understanding the differences between functions, roles, and activities is crucial for accurate modeling of complex systems.
 ### Function
