@@ -8,3 +8,4 @@ So far I have these models:
 * [General Mandate Model](https://github.com/bartbink/bartbink.github.io/wiki/Generalised-Mandate-Model)  
 * [General Mandate Model with restrictions](https://github.com/bartbink/bartbink.github.io/wiki/Generalised-Mandate-Model)  
 * [REA Model](https://github.com/bartbink/bartbink.github.io/wiki/REA-model)  
+* [How to model physical objects, activities, processes, and events.](https://github.com/bartbink/bartbink.github.io/wiki/How-to-model-physical-objects,-activities,-processes,-and-events.)  
