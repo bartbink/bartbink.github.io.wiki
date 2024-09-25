@@ -45,8 +45,12 @@ Expresses possibility or potential. Used for describing general knowledge or cap
 turtle
 
 ex:Pump ex:canHave ex:Capacity .
+```
 **SHACL constraint:**
-turtleCopyex:PumpShape
+```sh
+turtle
+
+ex:PumpShape
   a sh:NodeShape ;
   sh:targetClass ex:Pump ;
   sh:property [
@@ -61,7 +65,9 @@ Expresses requirements or obligations. Used for describing specifications or sta
 turtle
 
 ex:SafetyValve ex:shallHave ex:PressureRating .
+```
 **SHACL constraint:**
+```sh
 turtle
 
 ex:SafetyValveShape
@@ -75,10 +81,17 @@ ex:SafetyValveShape
 ```
 ### Has
 Expresses actual possession or characteristic. Used for describing specific instances or facts about individual objects.
-Example in RDF:
-turtleCopyex:Pump101 ex:has ex:Capacity100 .
-SHACL constraint:
-turtleCopyex:SpecificPumpShape
+**Example:**
+```sh
+turtle
+
+ex:Pump101 ex:has ex:Capacity100 .
+```
+**SHACL constraint:**
+```sh
+turtle
+
+ex:SpecificPumpShape
   a sh:NodeShape ;
   sh:targetClass ex:SpecificPump ;
   sh:property [
@@ -86,25 +99,38 @@ turtleCopyex:SpecificPumpShape
     sh:minCount 1 ;
     sh:class ex:Capacity ;
   ] .
-Practical Application
+```
+## Practical Application
 By combining these concepts in our information models, we can create more expressive and precise representations of complex systems. For instance, we can model a pump system as follows:
 
-Define the function of a pump:
-turtleCopyex:Pump ex:hasIntendedFunction ex:FluidPumping .
+1. Define the function of a pump:
+```sh
+turtle
 
-Specify potential properties:
-turtleCopyex:Pump ex:canHave ex:Capacity .
+ex:Pump ex:hasIntendedFunction ex:FluidPumping .
+```
+2. Specify potential properties:
+```sh
+turtle
+
+ex:Pump ex:canHave ex:Capacity .
 ex:Pump ex:canHave ex:OperatingPressure .
+```
+3. Set requirements for specific types:
+```sh
+turtle
 
-Set requirements for specific types:
-turtleCopyex:HighPressurePump ex:shallHave ex:PressureRating .
+ex:HighPressurePump ex:shallHave ex:PressureRating .
+```
+4. Describe actual instances:
+```sh
+turtle
 
-Describe actual instances:
-turtleCopyex:Pump101 a ex:HighPressurePump ;
+ex:Pump101 a ex:HighPressurePump ;
   ex:has ex:Capacity100 ;
   ex:has ex:PressureRating500 ;
   ex:hasRole ex:FeedPump ;
   ex:performerIn ex:Pumping1 .
-
+```
 
 By using this approach, we create a model that distinguishes between inherent functions, potential properties, required characteristics, and actual data about specific instances. This allows for flexible and precise modeling of complex systems, supporting both general knowledge representation and specific data management.
