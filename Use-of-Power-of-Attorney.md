@@ -42,8 +42,3 @@ The EWC Wallet ecosystem should be able to automatically verify the validity of 
 * **Ease of Business Transactions:** In the scenario, the bank requires proof that the secretary is duly authorized to open a bank account on behalf of the company. A well-established mandate chain helps the bank quickly verify this authority without extensive manual checks.
 * **Confidence among Stakeholders:** Clear mandate chains ensure that all stakeholders, including business partners, regulatory bodies, and internal personnel, are confident in the legitimacy of delegated actions, reducing the risk of disputes and compliance issues.
 Overall, the concept of a mandate chain is crucial for ensuring the integrity and legality of delegated authorities in a business setting. Enhancing the model to robustly support this concept not only aids in legal compliance but also boosts trust and efficiency in business operations. Your model appears to be on the right path to addressing these needs effectively.
-
-# Prerequisite
-* The delegator has been added to the Organisational Wallet and has received a DID.
-* The delegator has the required signatory rights or a PoA Credential with the required rights.
-* The delegatee has been added to the Organisational Wallet and has received a DID.
