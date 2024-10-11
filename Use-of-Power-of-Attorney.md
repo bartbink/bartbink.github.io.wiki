@@ -2,7 +2,7 @@
 ## Scenario: Implementing Mandate Chains in Business Operations
 
 ### Background
-In business settings, owners often delegate specific tasks to trusted employees to streamline operations and focus on strategic decisions. However, this delegation must be supported by a clear and legally verifiable authorization chain to ensure compliance and legitimacy. 
+In business settings, owners often delegate specific tasks to trusted employees or someone from another organisation to streamline operations and focus on strategic decisions. However, this delegation must be supported by a clear and legally verifiable authorization chain to ensure compliance and legitimacy. 
 
 ### Example
 Consider a company owner who has full signatory rights but prefers not to manage routine yet important tasks, such as opening bank accounts for the company. The owner decides to delegate this responsibility to their secretary.
