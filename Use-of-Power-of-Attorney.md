@@ -24,7 +24,7 @@ Consider a company owner who has full signatory rights but prefers not to manage
 Mandate chains are essential in business environments to maintain the integrity of delegated tasks. By establishing a clear and verifiable link back to the ultimate holder of rights, companies can ensure that all actions taken under such mandates are both legal and accepted by external entities, such as banks.
 
 
-# mandate chaining
+# Mandate chaining
 This part captures the practical complexities and necessity of establishing a clear, verifiable chain of authority within mandates, especially in business contexts where delegated powers are common. Implementing a "mandate chain" is a robust solution to ensure that each delegation is grounded in legitimate authority.
 
 ## Purpose of Mandate Chaining
