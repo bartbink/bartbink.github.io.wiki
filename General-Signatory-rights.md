@@ -53,7 +53,9 @@ Any other restriction or delegation can also be stated in a Signatory Rule, but 
 ### 1.2.1 Full Signatory Rights
 
 Full Signatory Rights is the case when a single person can sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a Sole Trader or a small company with one owner for instance.
-For example, Petronella Malteskog is the director and owner of TB Accounting Firm AB and has the signatory rights of her company. This means, she can sign any contract, agreement or document for her company. She has this right because the company law states that she as the sole owner of the company registered at the Chamber of Commerce can do so.
+
+**Example**  
+Petronella Malteskog is the director and owner of TB Accounting Firm AB and has the signatory rights of her company. This means, she can sign any contract, agreement or document for her company. She has this right because the company law states that she as the sole owner of the company registered at the Chamber of Commerce can do so.
 She registered her company at the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.
 
 We will translate this into a model in a few steps:
@@ -112,7 +114,89 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/6ec5dafd-bce0-4a09-9b4b-e4c760363b5d)
 
-> 2. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
+> 2. She registered her company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
+
+<!--
+```
+@startuml
+title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
+
+
+class Authorisation <<Full Rights>> {
+ is_grounded_in
+ is_provided_by :
+ has_rule :
+}
+
+class AuthorisationRule <<sign individually>> {
+ authorises :
+ joint approval : [<S>Y</S>/N]
+}
+
+interface Post_ <<Clerk>> {
+ name : Clerk
+ held_by_person :
+}
+
+interface Post <<Director>> {
+ name : Director
+ held_by_person :
+}
+
+class Person_ <<Bernt>> {
+ full name : Bernt Herman Ört
+}
+
+class Person <<Petronella>> {
+ full name : Petronella Malteskog
+}
+
+class Organisation_ <<Chamber of Commerce>> {
+ EUID : SEBOLREG.100000-0001
+ statutairyName : Chamber of Commerce
+ has_post
+}
+
+class Organisation <<TB Accounting Firm AB>> {
+ EUID : SEBOLREG.556192-9323
+ statutairyName : TB Accounting Firm AB
+ has_authorisation
+ has_post
+}
+
+class Ground <<Company Law>> {
+ name: Company Law
+}
+
+Authorisation::is_provided_by -left-> Post_ #line:DarkRed;text:DarkRed
+Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
+AuthorisationRule::authorises -right-> Post #line:DarkRed;text:DarkRed
+Authorisation::is_grounded_in -up-> Ground #line:DarkRed;text:DarkRed
+Organisation::has_post -down-> Post #line:DarkRed;text:DarkRed
+Organisation_::has_post -down-> Post_ #line:DarkRed;text:DarkRed
+Post::held_by_person -down-> Person  #line:DarkRed;text:DarkRed
+Post_::held_by_person -down-> Person_  #line:DarkRed;text:DarkRed
+
+class Authorisation #LightYellow;line:DarkRed;text:DarkRed
+interface Post #LightYellow;line:DarkRed;text:DarkRed
+class Person #LightYellow;line:DarkRed;text:DarkRed
+class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
+
+class Ground #LightGreen;line:DarkGreen;text:DarkGreen
+interface Post_ #LightGreen;line:DarkGreen;text:DarkGreen
+class Person_ #LightGreen;line:DarkGreen;text:DarkGreen
+class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation_ #LightGreen;line:DarkGreen;text:DarkGreen
+
+hide circle
+
+@enduml
+
+```
+-->
+
+![image](https://github.com/user-attachments/assets/9d029166-03fc-445f-9d76-52f5414d7b16)
 
 
 ## 1.3 Goal of the Signatory Rights attestation
