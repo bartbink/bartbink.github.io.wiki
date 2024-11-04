@@ -114,6 +114,8 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/6ec5dafd-bce0-4a09-9b4b-e4c760363b5d)
 
+In this first step it clearly states that Petronella has the right to sign individually for her company. If we would add attributes like start and end date, some other administrative attributes, this would be the minimal information to state Petronella's signatory rights at het company. Together with the EUCC, where she is mentioned as a person who can individually represent her company, a relying party can trust the credentials (once the person holding the signatory rights attestation is matched with the person mentioned on the EUCC).
+
 > 2. She registered her company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
 
 <!--
@@ -198,6 +200,7 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/9d029166-03fc-445f-9d76-52f5414d7b16)
 
+In this second step
 
 ## 1.3 Goal of the Signatory Rights attestation
 
