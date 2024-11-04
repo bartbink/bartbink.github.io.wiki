@@ -50,6 +50,79 @@ The meaning of Signatory Rights (SR) reaches further than what we use here. In o
 
 Any other restriction or delegation can also be stated in a Signatory Rule, but will be called Power of Attorney, Mandate or Authorisation.
 
+### 1.2.1 Full Signatory Rights
+
+Full Signatory Rights is the case when a single person can sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a Sole Trader or a small company with one owner for instance.
+For example, Petronella Malteskog is the director and owner of TB Accounting Firm AB and has the signatory rights of her company. This means, she can sign any contract, agreement or document for her company. She has this right because the company law states that she as the sole owner of the company registered at the Chamber of Commerce can do so.
+She registered her company at the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.
+
+We will translate this into a model in a few steps:
+> 1. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
+
+
+```
+@startuml
+title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
+
+
+class Authorisation <<Full Rights>> {
+ has_rule :
+}
+
+class AuthorisationRule <<sign individually>> {
+ authorises :
+ joint approval : [<S>Y</S>/N]
+}
+
+interface Post <<Director>> {
+ name : Director
+ has_role
+ held_by_person :
+}
+
+class Person <<Petronella>> {
+ full name : Petronella Malteskog
+}
+
+class Organisation <<TB Accounting Firm AB>> {
+ EUID : SEBOLREG.556192-9323
+ statutairyName : TB Accounting Firm AB
+ has_authorisation
+ has_post
+}
+
+Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
+AuthorisationRule::authorises -right-> Post #line:DarkRed;text:DarkRed
+Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
+Organisation::has_post -down-> Post #line:DarkRed;text:DarkRed
+Post::held_by_person -down-> Person  #line:DarkRed;text:DarkRed
+
+class Authorisation #LightYellow;line:DarkRed;text:DarkRed
+interface Post #LightYellow;line:DarkRed;text:DarkRed
+class Person #LightYellow;line:DarkRed;text:DarkRed
+class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
+
+
+hide circle
+
+@enduml
+```
+
+
+Principal: TB Accounting Firm AB, 556192-9323
+Power of Attorney for: Värmdö municipality
+Authorized Representative: Petronella Malteskog, 19860210-2389
+Validity Period: 2024-06-27 to 2026-06-26
+Receipt Number: MOFO000001448
+The Power of Attorney is Signed by
+
+Name: Bernt Herman Ört
+Date: 2024-06-27
+
+
+
+
 ## 1.3 Goal of the Signatory Rights attestation
 
 The goal of the Signatory Rights attestation is for relying parties to ensure trust in a person representing an organisation and who is the Holder of the Signatory Rights by 
