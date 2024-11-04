@@ -59,7 +59,7 @@ She registered her company at the clerk, Bernt Herman Ört, who followed local p
 We will translate this into a model in a few steps:
 > 1. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
 
-
+<!--
 ```
 @startuml
 title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
@@ -108,19 +108,11 @@ hide circle
 
 @enduml
 ```
+-->
 
+![image](https://github.com/user-attachments/assets/6ec5dafd-bce0-4a09-9b4b-e4c760363b5d)
 
-Principal: TB Accounting Firm AB, 556192-9323
-Power of Attorney for: Värmdö municipality
-Authorized Representative: Petronella Malteskog, 19860210-2389
-Validity Period: 2024-06-27 to 2026-06-26
-Receipt Number: MOFO000001448
-The Power of Attorney is Signed by
-
-Name: Bernt Herman Ört
-Date: 2024-06-27
-
-
+> 2. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
 
 
 ## 1.3 Goal of the Signatory Rights attestation
