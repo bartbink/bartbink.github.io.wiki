@@ -41,30 +41,23 @@ company registration offices as authentic sources for the LPID](#41-trust-requir
 ## 1.1 Scope
 
 This document is the Signatory Rights Rulebook.
-It contains requirements specific to the LPID and its issuance process.
-This LPID Rulebook contains the following topics: background of LPID, a reference to LPID attributes, a reference to the generic LPID issuance process, and Trust Infrastructure details.
+It contains requirements specific to the Signatory Rights and its issuance process.
+This Rulebook contains the following topics: elaboration on Signatory Rights, a reference to the attributes, a reference to the generic Signatory Rights issuance process, and Trust Infrastructure details.
 
-\[[Topic
-10](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/annexes/annex-2/annex-2-high-level-requirements.md#a2310-topic-10---issuing-a-pid-or-attestation-to-the-eudi-wallet)/[23](https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/blob/main/docs/annexes/annex-2/annex-2-high-level-requirements.md#a2310-topic-10---issuing-a-pid-or-attestation-to-the-eudi-wallet)\]
-in the ARF 1.4 specifies that PID must be issued in the \[SD-JWT VC\] format amongst other. This rulebook supports the \[SD-JWT VC\]
-requirements.
+## 1.2 Elaboration on Signatory Rights (SR)
 
-## 1.2 Background
+The meaning of Signatory Rights (SR) reaches further than what we use here. In our context Signatory Rights are stated as follows: the signing authority or attorney under Corporate Signatory Rights is authorised to sign on behalf of the company, either individually or jointly and is registered at the Chamber of Commerce under Company Law.
 
-The LPID is defined in the Regulation (EU) 2024/1183 as "*"person identification data" means a set of data that is issued in accordance
-with Union or national law and that enables the establishment of the identity of a natural or legal person, or of a natural person
-representing another natural person or a legal person*. "
+Any other restriction or delegation can also be stated in a Signatory Rule, but will be called Power of Attorney, Mandate or Authorisation.
 
-The Legal PID is Person Identification Data for legal persons. The LPID attributes and generic LPID issuance process have been agreed upon by all company registration offices in the pilot for the EWC and are the basis for a common LPID schema. The Legal PID will henceforth be abbreviated as \"LPID\".
+## 1.3 Goal of the Signatory Rights attestation
 
-## 1.3 Goal of the LPID attestation
+The goal of the Signatory Rights attestation is for relying parties to ensure trust in a person representing an organisation and who is the Holder of the Signatory Rights by 
+   1\) verifying the integrity of the Signatory Rights. This could for example be done by verifying trusted lists or technical controls against schema.
 
-The goal of the LPID attestation is for relying parties to ensure trust in an organization that is the Holder of the LPID by 
-   1\) verifying the integrity of the LPID. This could for example be done by verifying trusted lists or technical controls against schema.
+   2\) validating the Signatory Rights. Validating includes checking that the Signatory Rights is not altered or revoked
 
-   2\) validating the LPID. Validating includes checking that the LPID is not altered or revoked
-
-The LPID ensures those two factors and therefore that a Legal person EUDI Wallet Instance is trustworthy. 
+The Signatory Rights ensures those two factors and therefore that a Person Representing a Company is trustworthy. 
 
 ## 1.4 Key words
 
