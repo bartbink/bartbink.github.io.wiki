@@ -238,25 +238,25 @@ class AuthorisationRule <<sign explicitly>> {
 }
 
 interface Post1 <<Director>> {
- name : Director
+ name : CEO
  has_role
  held_by_person :
 }
 
 interface Post2 <<Board member 1>> {
- name : Director
+ name : Chair of the board
  has_role
  held_by_person :
 }
 
 interface Post3 <<Board member 2>> {
- name : Director
+ name : Treasurer of the board
  has_role
  held_by_person :
 }
 
 interface Post4 <<Board member 3>> {
- name : Director
+ name : Technology Chair
  has_role
  held_by_person :
 }
@@ -324,7 +324,8 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/d4939fd0-e91d-4083-9d83-33aac019852a)
+![image](https://github.com/user-attachments/assets/1a3b2ca8-28fe-4ec2-81e0-d4979051e163)
+
 
 In this first step it clearly states that:  
 > 1.The board has the right to sign jointly for the company if at least two board members sign.
