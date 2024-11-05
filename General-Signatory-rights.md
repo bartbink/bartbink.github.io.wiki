@@ -340,7 +340,8 @@ The attributes of Authorisation rule needs some clarification.
 > * One of is chosen when one of the Posts is needed to sign
 > * Majority is chosen when a majority is needed to sign
 > * At least x of n is chosen when there is a minimum threshold of Posts to sign needed
-> * Explicitly is chosen if none of the above suits the Authorisation Rule and the signatures per Post can be stated explicitly. This is the case in our example.
+> * Explicitly is chosen if none of the above suits the Authorisation Rule and the signatures per Post can be stated explicitly. This is the case in our example.  
+
 > number of authorised states the total number of Posts involved in this rule.
 > explicit posts is a boolean that states if the Authorisation Rule require explicit combination of Posts. This is the case in our example. (This attribute may be obsolete because the Enumeration already states this fact).  
 
