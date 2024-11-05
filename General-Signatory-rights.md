@@ -328,8 +328,8 @@ hide circle
 
 
 In this first step it clearly states that:  
-> 1.The board has the right to sign jointly for the company if at least two board members sign.
-> 1. And Petronella has the right to sign individually for the company.  
+> 1. The board has the right to sign jointly for the company if at least two board members sign.  
+> 2. And Petronella has the right to sign individually for the company.  
 
 If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's and the board's **signatory rights at the company**. Together with the EUCC, where Petronella and the board members are mentioned as persons who can individually or jointly represent the company, a relying party can trust the credentials (once the persons holding the signatory rights attestation are matched with the persons mentioned on the EUCC).
 
