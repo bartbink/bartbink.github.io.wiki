@@ -218,7 +218,111 @@ This is registered by the clerk, Bernt Herman Ört, who followed local procedure
 We will translate this into a model in a few steps:
 > 1. TB Accounting Firm AB has a Rule that gives the CEO, a Post held by Petronella Malteskog, and all the members of the board when signing jointly by at least two members, the Authorisation to, individually and jointly respectively, sign on behalf of her company.
 
+<!--
+```
+@startuml
+title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
 
+
+class Authorisation <<Mixed Rights>> {
+ has_rule :
+}
+
+class AuthorisationRule <<sign explicitly>> {
+ authorises :
+ joint approval : [Y/<S>N</S>]
+ jointType : ENUM {<S>Alone, All, One of,
+ <S>Majority, At Least x of</S>, explicitly}
+ number of mandatees : 4
+ explicit_posts : [Y/<S>N</S>]
+}
+
+interface Post1 <<Director>> {
+ name : Director
+ has_role
+ held_by_person :
+}
+
+interface Post2 <<Board member 1>> {
+ name : Director
+ has_role
+ held_by_person :
+}
+
+interface Post3 <<Board member 2>> {
+ name : Director
+ has_role
+ held_by_person :
+}
+
+interface Post4 <<Board member 3>> {
+ name : Director
+ has_role
+ held_by_person :
+}
+class Person1 <<Petronella>> {
+ full name : Petronella Malteskog
+}
+
+class Person2 <<Agnetha>> {
+ full name : Agnetha Fältskog
+}
+
+class Person3 <<Björn>> {
+ full name : Björn Ulvaeus
+}
+
+class Person4 <<Benny>> {
+ full name : Benny Andersson
+}
+
+class Organisation <<TB Accounting Firm AB>> {
+ EUID : SEBOLREG.556192-9323
+ statutairyName : TB Accounting Firm AB
+ has_authorisation
+ has_post
+}
+
+Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
+
+AuthorisationRule::authorises -right-> "alone" Post1 #line:DarkRed;text:DarkRed
+
+<> diamond
+
+AuthorisationRule::authorises - "at least 2" diamond #line:DarkRed;text:DarkRed
+diamond - Post2 #line:DarkRed;text:DarkRed
+diamond - Post3 #line:DarkRed;text:DarkRed
+diamond - Post4 #line:DarkRed;text:DarkRed
+
+Post1 -down-> Post2 #line:White
+Post2 -down-> Post3 #line:White
+Post3 -down-> Post4 #line:White
+
+Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
+Organisation::has_post -down-> Post1 #line:DarkRed;text:DarkRed
+Post1::held_by_person -right-> Person1  #line:DarkRed;text:DarkRed
+Post2::held_by_person -right-> Person2  #line:DarkRed;text:DarkRed
+Post3::held_by_person -right-> Person3  #line:DarkRed;text:DarkRed
+Post4::held_by_person -right-> Person4  #line:DarkRed;text:DarkRed
+
+class Authorisation #LightYellow;line:DarkRed;text:DarkRed
+interface Post1 #LightYellow;line:DarkRed;text:DarkRed
+interface Post2 #LightYellow;line:DarkRed;text:DarkRed
+interface Post3 #LightYellow;line:DarkRed;text:DarkRed
+interface Post4 #LightYellow;line:DarkRed;text:DarkRed
+class Person1 #LightYellow;line:DarkRed;text:DarkRed
+class Person2 #LightYellow;line:DarkRed;text:DarkRed
+class Person3 #LightYellow;line:DarkRed;text:DarkRed
+class Person4 #LightYellow;line:DarkRed;text:DarkRed
+class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
+
+
+hide circle
+
+@enduml
+```
+-->
 
 ## 1.3 Goal of the Signatory Rights attestation
 
