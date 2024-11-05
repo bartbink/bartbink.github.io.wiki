@@ -188,7 +188,6 @@ class Organisation #LightYellow;line:DarkRed;text:DarkRed
 class Ground #LightGreen;line:DarkGreen;text:DarkGreen
 interface Post_ #LightGreen;line:DarkGreen;text:DarkGreen
 class Person_ #LightGreen;line:DarkGreen;text:DarkGreen
-class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
 class Organisation_ #LightGreen;line:DarkGreen;text:DarkGreen
 
 hide circle
@@ -350,6 +349,151 @@ If we would add attributes like start and end date, some other administrative at
 
 > 2. The board and the CEO are registered as Signatory Rights holders of te company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
 
+<!--
+```
+@startuml
+title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
+
+
+class Authorisation <<Mixed Rights>> {
+ is_grounded_in
+ is_provided_by :
+ has_rule :
+}
+
+class AuthorisationRule <<sign explicitly>> {
+ authorises :
+ joint approval : [Y/<S>N</S>]
+ jointType : ENUM {<S>Alone, All, One of,
+ <S>Majority, At Least x of</S>, explicitly}
+ number of authorised : 4
+ explicit_posts : [Y/<S>N</S>]
+}
+
+interface Post1 <<Director>> {
+ name : CEO
+ has_role
+ held_by_person :
+}
+
+interface Post2 <<Board member 1>> {
+ name : Chair of the board
+ has_role
+ held_by_person :
+}
+
+interface Post3 <<Board member 2>> {
+ name : Treasurer of the board
+ has_role
+ held_by_person :
+}
+
+interface Post4 <<Board member 3>> {
+ name : Technology Chair
+ has_role
+ held_by_person :
+}
+
+interface Post5 <<Clerk>> {
+ name : Clerk
+ held_by_person :
+}
+
+
+
+class Person1 <<Petronella>> {
+ full name : Petronella Malteskog
+}
+
+class Person2 <<Agnetha>> {
+ full name : Agnetha Fältskog
+}
+
+class Person3 <<Björn>> {
+ full name : Björn Ulvaeus
+}
+
+class Person4 <<Benny>> {
+ full name : Benny Andersson
+}
+
+class Person5 <<Bernt>> {
+ full name : Bernt Herman Ört
+}
+
+class Organisation_ <<Chamber of Commerce>> {
+ EUID : SEBOLREG.100000-0001
+ statutairyName : Chamber of Commerce
+ has_post
+}
+
+class Organisation <<TB Accounting Firm AB>> {
+ EUID : SEBOLREG.556192-9323
+ statutairyName : TB Accounting Firm AB
+ has_authorisation
+ has_post
+}
+
+class Ground <<Company Law>> {
+ name: Company Law
+}
+
+class Ground_ <<Organisation By-Laws>> {
+ name: By-Laws
+}
+
+Authorisation::is_provided_by -left-> Post5 #line:DarkRed;text:DarkRed
+Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
+Authorisation::is_grounded_in -up-> Ground #line:DarkRed;text:DarkRed
+Authorisation::is_grounded_in -up-> Ground_ #line:DarkRed;text:DarkRed
+AuthorisationRule::authorises -right-> "alone" Post1 #line:DarkRed;text:DarkRed
+
+<> diamond
+
+AuthorisationRule::authorises - "at least 2" diamond #line:DarkRed;text:DarkRed
+diamond - Post2 #line:DarkRed;text:DarkRed
+diamond - Post3 #line:DarkRed;text:DarkRed
+diamond - Post4 #line:DarkRed;text:DarkRed
+
+Post1 -down-> Post2 #line:White
+Post2 -down-> Post3 #line:White
+Post3 -down-> Post4 #line:White
+
+Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
+Organisation_::has_post -down-> Post5 #line:DarkRed;text:DarkRed
+Organisation::has_post -down-> Post1 #line:DarkRed;text:DarkRed
+
+Post1::held_by_person -right-> Person1  #line:DarkRed;text:DarkRed
+Post2::held_by_person -right-> Person2  #line:DarkRed;text:DarkRed
+Post3::held_by_person -right-> Person3  #line:DarkRed;text:DarkRed
+Post4::held_by_person -right-> Person4  #line:DarkRed;text:DarkRed
+Post5::held_by_person -down-> Person5  #line:DarkRed;text:DarkRed
+
+class Authorisation #LightYellow;line:DarkRed;text:DarkRed
+interface Post1 #LightYellow;line:DarkRed;text:DarkRed
+interface Post2 #LightYellow;line:DarkRed;text:DarkRed
+interface Post3 #LightYellow;line:DarkRed;text:DarkRed
+interface Post4 #LightYellow;line:DarkRed;text:DarkRed
+class Person1 #LightYellow;line:DarkRed;text:DarkRed
+class Person2 #LightYellow;line:DarkRed;text:DarkRed
+class Person3 #LightYellow;line:DarkRed;text:DarkRed
+class Person4 #LightYellow;line:DarkRed;text:DarkRed
+class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
+
+interface Post5 #LightGreen;line:DarkGreen;text:DarkGreen
+class Person5 #LightGreen;line:DarkGreen;text:DarkGreen
+class Organisation_ #LightGreen;line:DarkGreen;text:DarkGreen
+class Ground #LightGreen;line:DarkGreen;text:DarkGreen
+class Ground_ #LightGreen;line:DarkGreen;text:DarkGreen
+
+hide circle
+
+@enduml
+```
+-->
+
+![image](https://github.com/user-attachments/assets/e408e124-8b6c-4a8e-9c49-8a95c3b9237b)
 
 
 ## 1.3 Goal of the Signatory Rights attestation
