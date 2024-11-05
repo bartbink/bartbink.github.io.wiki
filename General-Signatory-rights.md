@@ -331,6 +331,19 @@ In this first step it clearly states that:
 > 1. The board has the right to sign jointly for the company if at least two board members sign.  
 > 2. And Petronella has the right to sign individually for the company.  
 
+The attributes of Authorisation rule needs some clarification.  
+> authorises: points to all the involved Posts that are (partly) authorised by this rule.
+> joint approval: is a boolean that states No if all involved Posts have full signatory rights by signing alone. It states Yes if there is at least one joint signage stated. So in our example it is Yes.
+> jointType: This is an Enumeration value
+> * alone is chosen when all Posts can sign individually
+> * all is chosen when all Posts must jointly sign
+> * One of is chosen when one of the Posts is needed to sign
+> * Majority is chosen when a majority is needed to sign
+> * At least x of n is chosen when there is a minimum threshold of Posts to sign needed
+> * Explicitly is chosen if none of the above suits the Authorisation Rule and the signatures per Post can be stated explicitly. This is the case in our example.
+> number of authorised states the total number of Posts involved in this rule.
+> explicit posts is a boolean that states if the Authorisation Rule require explicit combination of Posts. This is the case in our example. (This attribute may be obsolete because the Enumeration already states this fact).  
+
 If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's and the board's **signatory rights at the company**. Together with the EUCC, where Petronella and the board members are mentioned as persons who can individually or jointly represent the company, a relying party can trust the credentials (once the persons holding the signatory rights attestation are matched with the persons mentioned on the EUCC).
 
 
