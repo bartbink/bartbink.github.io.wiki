@@ -208,12 +208,15 @@ Here we see **the minimal information needed to state signatory rights at a comp
 Joint Signatory Rights is the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
 
 **Example**  
-Petronella Malteskog is the appointed CEO of TB Accounting Firm AB by the board and has the signatory rights of the company. The board consisting of three people, also have signatory rights if at least two of the three sign. This means, she or at least two of the board, can sign any contract, agreement or document for her company. The board has this right because the company law states that the board as the management of the company registered at the Chamber of Commerce, together with the company by-laws, can do so.
-Petronella has this right because it is mentioned with the company registation at the Chamber of Commerce, together with the company by-laws.
+Petronella Malteskog is the appointed CEO of TB Accounting Firm AB by the board and has the signatory rights of the company. The board consisting of three people, Agnetha Fältskog,
+Björn Ulvaeus and Benny Andersson. The board also has signatory rights if at least two of the three members sign. This means, Petronella or at least two of the board, can sign any contract, agreement or document for her company.  
+
+The board has this right because the company law states that the board as the management of the company registered at the Chamber of Commerce, together with the company by-laws, can do so.  
+Petronella has this right because it is mentioned with the company registration at the Chamber of Commerce, together with the company by-laws.  
 This is registered by the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.  
 
 We will translate this into a model in a few steps:
-> 1. TB Accounting Firm AB has a Rule that gives the CEO, a Post held by Petronella Malteskog, and all the members of the board when signing jointly by at least two members, the Authorisation to individually and jointly respectively sign on behalf of her company.
+> 1. TB Accounting Firm AB has a Rule that gives the CEO, a Post held by Petronella Malteskog, and all the members of the board when signing jointly by at least two members, the Authorisation to, individually and jointly respectively, sign on behalf of her company.
 
 
 
