@@ -46,13 +46,13 @@ This Rulebook contains the following topics: elaboration on Signatory Rights, a 
 
 ## 1.2 Elaboration on Signatory Rights (SR)
 
-The meaning of Signatory Rights (SR) reaches further than what we use here. In our context Signatory Rights are stated as follows: the signing authority or attorney under Corporate Signatory Rights is authorised to sign on behalf of the company, either individually or jointly and is registered at the Chamber of Commerce under Company Law.
+The meaning of Signatory Rights (SR) reaches further than what we use here. In our context Signatory Rights are stated as follows: **the signing authority or attorney under Corporate Signatory Rights is authorised to sign on behalf of the company, either individually or jointly and is registered at the Chamber of Commerce under Company Law**.
 
 Any other restriction or delegation can also be stated in a Signatory Rule, but will be called Power of Attorney, Mandate or Authorisation.
 
 ### 1.2.1 Full Signatory Rights
 
-Full Signatory Rights is the case when a single person can sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a Sole Trader or a small company with one owner for instance.
+Full Signatory Rights is the case when a single person can individually sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a Sole Trader or a small company with one owner for instance.
 
 **Example**  
 Petronella Malteskog is the director and owner of TB Accounting Firm AB and has the signatory rights of her company. This means, she can sign any contract, agreement or document for her company. She has this right because the company law states that she as the sole owner of the company registered at the Chamber of Commerce can do so.
@@ -114,7 +114,7 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/6ec5dafd-bce0-4a09-9b4b-e4c760363b5d)
 
-In this first step it clearly states that Petronella has the right to sign individually for her company. If we would add attributes like start and end date, some other administrative attributes, this would be the minimal information to state Petronella's signatory rights at het company. Together with the EUCC, where she is mentioned as a person who can individually represent her company, a relying party can trust the credentials (once the person holding the signatory rights attestation is matched with the person mentioned on the EUCC).
+In this first step it clearly states that Petronella has the right to sign individually for her company. If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's **signatory rights at het company**. Together with the EUCC, where she is mentioned as a person who can individually represent her company, a relying party can trust the credentials (once the person holding the signatory rights attestation is matched with the person mentioned on the EUCC).
 
 > 2. She registered her company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
 
@@ -200,7 +200,22 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/9d029166-03fc-445f-9d76-52f5414d7b16)
 
-In this second step
+In this second step provides us with the grounds of the right to sign. Since the company law states Petronella in her role as director/owner can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the company and the accompanying details in the register.
+Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal**.  
+
+### 1.2.2 Joint Signatory Rights
+
+Joint Signatory Rights is the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
+
+**Example**  
+Petronella Malteskog is the appointed CEO of TB Accounting Firm AB by the board and has the signatory rights of the company. The board consisting of three people, also have signatory rights if at least two of the three sign. This means, she or at least two of the board, can sign any contract, agreement or document for her company. The board has this right because the company law states that the board as the management of the company registered at the Chamber of Commerce, together with the company by-laws, can do so.
+Petronella has this right because it is mentioned with the company registation at the Chamber of Commerce, together with the company by-laws.
+This is registered by the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.  
+
+We will translate this into a model in a few steps:
+> 1. TB Accounting Firm AB has a Rule that gives the CEO, a Post held by Petronella Malteskog, and all the members of the board when signing jointly by at least two members, the Authorisation to individually and jointly respectively sign on behalf of her company.
+
+
 
 ## 1.3 Goal of the Signatory Rights attestation
 
