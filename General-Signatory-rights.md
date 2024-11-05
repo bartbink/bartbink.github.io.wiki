@@ -324,6 +324,15 @@ hide circle
 ```
 -->
 
+![image](https://github.com/user-attachments/assets/d4939fd0-e91d-4083-9d83-33aac019852a)
+
+In this first step it clearly states that:  
+> 1.The board has the right to sign jointly for the company if at least two board members sign.
+> 1. And Petronella has the right to sign individually for the company.  
+
+If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's and the board's **signatory rights at the company**. Together with the EUCC, where Petronella and the board members are mentioned as persons who can individually or jointly represent the company, a relying party can trust the credentials (once the persons holding the signatory rights attestation are matched with the persons mentioned on the EUCC).
+
+
 ## 1.3 Goal of the Signatory Rights attestation
 
 The goal of the Signatory Rights attestation is for relying parties to ensure trust in a person representing an organisation and who is the Holder of the Signatory Rights by 
