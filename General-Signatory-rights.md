@@ -199,7 +199,7 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/9d029166-03fc-445f-9d76-52f5414d7b16)
 
-In this second step provides us with the grounds of the right to sign. Since the company law states Petronella in her role as director/owner can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the company and the accompanying details in the register.
+This second step provides us with the grounds of the right to sign. Since the company law states Petronella in her role as director/owner can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the company and the accompanying details in the register.
 Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal**.  
 
 ### 1.2.2 Joint Signatory Rights
@@ -495,6 +495,7 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/e408e124-8b6c-4a8e-9c49-8a95c3b9237b)
 
+This second step reaffirms the authority to sign. According to company law, board members are authorized to sign, while the company's bylaws specify that either at least two board members or Petronella, as director/owner, must sign. This authority is further validated and documented by the clerk of the Chamber of Commerce, who registers the company and its essential details. Here, we see the minimal information required to confirm a company’s signatory rights, verified by a principal authority.
 
 ## 1.3 Goal of the Signatory Rights attestation
 
