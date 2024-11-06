@@ -296,7 +296,112 @@ hide circle
 This second step provides us with the grounds of the right to sign. Since the company law states Petronella in her role as director/owner can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the company and the accompanying details in the register.
 Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal**.  
 
-### 1.2.2 Joint Signatory Rights
+
+
+### 1.2.2 Chained Power of Attorney
+
+<!--
+```
+@startuml
+title A power of attorney chained to the signatory
+
+class Mandate <<Mixed Rights>> {
+ is_grounded_in :
+ is_mandated_by :
+ has_rule :
+}
+
+class Autorisation <<Full Rights>> {
+ is_grounded_in :
+ is_provided_by :
+ has_rule :
+}
+
+class MandateRule <<sign explicitly>> {
+ authorises :
+ joint approval : [<S>Y</S>/N]
+ jointType : ENUM {Alone, <S>All, One of,
+ <S>Majority, At Least x of, explicitly</S>}
+ number of authorised : 1
+ explicit_posts : [<S>Y</S>/N]
+ is_delegable : [<S>Y</S>/N]
+}
+
+class AuthorisationRule_ <<sign explicitly>> {
+ mandates :
+ joint approval : [<S>Y</S>/N]
+ jointType : ENUM {Alone, <S>All, One of,
+ <S>Majority, At Least x of, explicitly</S>}
+ number of authorised : 3
+ explicit_posts : [<S>Y</S>/N]
+ is_delegable : [Y/<S>N</S>]
+}
+
+interface Mandator <<Steven>> {
+ name : Steven Pickard Brouwer
+}
+
+interface Post_ <<Brian>> {
+ name : Brian Greenfield
+}
+
+interface Mandatee <<Anil>> {
+ name : Anil Mehta
+}
+
+interface PostA <<Steven>> {
+ name : Steven Pickard Brouwer
+}
+
+interface PostB <<Arthur>> {
+ name : Arthur Bol
+}
+
+interface PostC <<Teun>> {
+ name : Teun Korevaar
+}
+
+interface Ground {
+ name : Company Law
+}
+
+Mandate::is_grounded_in -up-> Autorisation #line:DarkRed;text:DarkRed
+Mandate::has_rule -right-> MandateRule #line:DarkRed;text:DarkRed
+Mandate::is_mandated_by -left-> Mandator #line:DarkRed;text:DarkRed
+
+MandateRule::authorises -right-> Mandatee #line:DarkRed;text:DarkRed
+
+Autorisation::is_grounded_in -up-> Ground #line:DarkGreen;text:DarkGreen
+Autorisation::has_rule -right-> AuthorisationRule_ #line:DarkGreen;text:DarkGreen
+Autorisation::is_provided_by -left-> Post_ #line:DarkGreen;text:DarkGreen
+
+AuthorisationRule_::mandates -up-> PostA #line:DarkGreen;text:DarkGreen
+AuthorisationRule_::mandates -right-> PostB #line:DarkGreen;text:DarkGreen
+AuthorisationRule_::mandates -down-> PostC #line:DarkGreen;text:DarkGreen
+
+PostA -down-> PostB #line:White
+PostB -down-> PostC #line:White
+
+class Mandate #LightYellow;line:DarkRed;text:DarkRed
+interface Mandator #LightYellow;line:DarkRed;text:DarkRed
+interface Mandatee #LightYellow;line:DarkRed;text:DarkRed
+class MandateRule #LightYellow;line:DarkRed;text:DarkRed
+class Autorisation #LightGreen;line:DarkGreen;text:DarkGreen
+class Post_ #LightGreen;line:DarkGreen;text:DarkGreen
+class AuthorisationRule_ #LightGreen;line:DarkGreen;text:DarkGreen
+class Ground #LightGreen;line:DarkGreen;text:DarkGreen
+class PostA #LightGreen;line:DarkGreen;text:DarkGreen
+class PostB #LightGreen;line:DarkGreen;text:DarkGreen
+class PostC #LightGreen;line:DarkGreen;text:DarkGreen
+
+hide circle
+
+@enduml
+```
+-->
+
+![image](https://github.com/user-attachments/assets/09876466-92fa-4872-8ea5-a736c7f98ebe)
+
 
 Joint Signatory Rights is the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
 
