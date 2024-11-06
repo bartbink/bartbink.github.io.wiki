@@ -95,6 +95,7 @@ title A power of attorney to open and manage a bank account
 class Mandate <<Mixed Rights>> {
  is_mandated_by :
  has_rule :
+ has_a_scope :
 }
 
 class MandateRule <<sign explicitly>> {
@@ -120,8 +121,13 @@ class Organisation <<M/s A & B Co. Ltd.>> {
  has_Mandate :
 }
 
+class Scope <<opening bank account>> {
+name : opening and\nmanaging a bank account
+}
+
 Mandate::has_rule -right-> MandateRule #line:DarkRed;text:DarkRed
 Mandate::is_mandated_by -left-> Mandator #line:DarkRed;text:DarkRed
+Mandate::has_a_scope -down-> Scope #line:DarkRed;text:DarkRed
 
 MandateRule::mandates -right-> Mandatee #line:DarkRed;text:DarkRed
 
@@ -133,6 +139,7 @@ interface Mandator #LightYellow;line:DarkRed;text:DarkRed
 interface Mandatee #LightYellow;line:DarkRed;text:DarkRed
 class MandateRule #LightYellow;line:DarkRed;text:DarkRed
 class Organisation #LightYellow;line:DarkRed;text:DarkRed
+class Scope #LightYellow;line:DarkRed;text:DarkRed
 
 
 hide circle
@@ -141,7 +148,8 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/3afe5749-1cc1-4e00-8ccc-13db91347d84)
+![image](https://github.com/user-attachments/assets/f4371435-3e9b-436f-b0d2-b3cb937296f6)
+
 
 
 
