@@ -80,7 +80,7 @@ The common seal of the said M/s A & B Co. Ltd., is hereto affixed pursuant to th
 
 So to summerise:
 
-A power of attorney to open and manage a bank account for the Indian Branch of M/s A & B Co. Ltd. is appointed to Mr. Anil Mehta by Mr. Steven Pickard Brouwer witnessed by Mr. Rajesh Sharma. 
+A power of attorney to open and manage a bank account for the Indian Branch of M/s A & B Co. Ltd. is appointed to Mr. Anil Mehta by Mr. Steven Pickard Brouwer. 
 
 
 We will translate this into a model in a few steps:
