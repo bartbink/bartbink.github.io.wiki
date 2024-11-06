@@ -76,15 +76,76 @@ NOW, LET IT BE KNOWN AND WITNESSED BY Mr. Rajesh Sharma, Notary Public, that the
 
 IN WITNESS WHEREOF the Company has put its seal this first day of July, 2024
 
-The common seal of the said M/s A & B Co. Ltd., is hereto affixed pursuant to the resolution of the Board of Directors dated in the presence of Mr. Stphan Pickard Brouwer a Director duly authorised in that behalf, in the presence of Mr. Anil Mehta and Mr. Rajesh Sharma.
+The common seal of the said M/s A & B Co. Ltd., is hereto affixed pursuant to the resolution of the Board of Directors dated in the presence of Mr. Steven Pickard Brouwer a Director duly authorised in that behalf, in the presence of Mr. Anil Mehta and Mr. Rajesh Sharma.
 
 So to summerise:
 
-A power of attorney to open and manage a bank account for the Indian Branch of M/s A & B Co. Ltd. is 
+A power of attorney to open and manage a bank account for the Indian Branch of M/s A & B Co. Ltd. is appointed to Mr. Anil Mehta by Mr. Steven Pickard Brouwer witnessed by Mr. Rajesh Sharma. 
 
 
 We will translate this into a model in a few steps:
-> 1. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
+> 1. setup the skeleton mandate (remember we will call it a mandate).
+
+<!--
+```
+@startuml
+title A power of attorney to open and manage a bank account
+
+
+class Mandate <<Mixed Rights>> {
+ is_mandated_by :
+ has_rule :
+}
+
+class MandateRule <<sign explicitly>> {
+ mandates :
+ joint approval : [<S>Y</S>/N]
+ jointType : ENUM {Alone, <S>All, One of,
+ <S>Majority, At Least x of, explicitly</S>}
+ number of authorised : 1
+ explicit_posts : [<S>Y</S>/N]
+}
+
+interface Mandator <<Steven>> {
+ name : Steven Pickard Brouwer
+}
+
+interface Mandatee <<Anil>> {
+ name : Anil Mehta
+}
+
+class Organisation <<M/s A & B Co. Ltd.>> {
+ EUID : NLHR.55431
+ statutairyName : M/s A & B Co. Ltd.
+ has_Mandate :
+}
+
+Mandate::has_rule -right-> MandateRule #line:DarkRed;text:DarkRed
+Mandate::is_mandated_by -left-> Mandator #line:DarkRed;text:DarkRed
+
+MandateRule::mandates -right-> Mandatee #line:DarkRed;text:DarkRed
+
+Organisation::has_Mandate -down-> Mandate #line:DarkRed;text:DarkRed
+
+
+class Mandate #LightYellow;line:DarkRed;text:DarkRed
+interface Mandator #LightYellow;line:DarkRed;text:DarkRed
+interface Mandatee #LightYellow;line:DarkRed;text:DarkRed
+class MandateRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
+
+
+hide circle
+
+@enduml
+```
+-->
+
+![image](https://github.com/user-attachments/assets/3afe5749-1cc1-4e00-8ccc-13db91347d84)
+
+
+
+> 2. make it robust.
 
 <!--
 ```
