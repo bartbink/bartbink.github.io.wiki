@@ -278,15 +278,15 @@ class Ground {
  name: string
 }
 
-SignatoryRight::is_provided_by -left-> Post_ #line:DarkGreen;text:DarkGreen
-SignatoryRight::has_rule -right-> SignatoryRule #line:DarkRed;text:DarkRed
-SignatoryRule::authorises -right-> Post #line:DarkRed;text:DarkRed
-SignatoryRight::is_grounded_in -up-> Ground #line:DarkGreen;text:DarkGreen
-Organisation::has_post -down-> Post #line:DarkRed;text:DarkRed
-Organisation::has_signatory_right -down-> SignatoryRight #line:DarkRed;text:DarkRed
-Organisation_::has_post -down-> Post_ #line:DarkGreen;text:DarkGreen
-Post::held_by_person -down-> Person  #line:DarkRed;text:DarkRed
-Post_::held_by_person -down-> Person_  #line:DarkGreen;text:DarkGreen
+SignatoryRight::is_provided_by -left-> "1..n" Post_ #line.dashed:DarkGreen;text:DarkGreen
+SignatoryRight::has_rule -right-> "1..n" SignatoryRule #line:DarkRed;text:DarkRed
+SignatoryRule::authorises -right-> "1..n" Post #line:DarkRed;text:DarkRed
+SignatoryRight::is_grounded_in -up-> "1..n" Ground #line.dashed:DarkGreen;text:DarkGreen
+Organisation::has_post -down-> "1..n" Post #line:DarkRed;text:DarkRed
+Organisation::has_signatory_right -down-> "1..n" SignatoryRight #line:DarkRed;text:DarkRed
+Organisation_::has_post -down-> "1..n" Post_ #line:DarkGreen;text:DarkGreen
+Post::held_by_person -down-> "1..n" Person  #line:DarkRed;text:DarkRed
+Post_::held_by_person -down-> "1..n" Person_  #line:DarkGreen;text:DarkGreen
 
 class SignatoryRight #LightYellow;line:DarkRed;text:DarkRed
 interface Post #LightYellow;line:DarkRed;text:DarkRed
@@ -305,7 +305,7 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/4bd3288a-ff20-405b-ba89-21f1dab49864)
+![image](https://github.com/user-attachments/assets/f9ac428a-1f34-4084-bcb4-aedfe3363c96)
 
 
 ### 1.2.2 Joint Signatory Rights
