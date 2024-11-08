@@ -312,13 +312,13 @@ hide circle
 
 ### 1.2.2 Joint Signatory Rights
 
-Joint Signatory Rights are the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
+Joint Signatory Rights are the case when a multiple of persons can jointly sign any contract or document for an organisation and it is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
 
 **Example**  
 Petronella Malteskog is the appointed CEO of TB Accounting Firm AB by the board and has the signatory rights of the company. The board consisting of three people, Agnetha Fältskog,
-Björn Ulvaeus and Benny Andersson. The board also has signatory rights if at least two of the three members sign. This means, Petronella or at least two of the board, can sign any contract, agreement or document for her company.  
+Björn Ulvaeus and Benny Andersson, also has signatory rights if at least two of the three members sign. This means, Petronella or at least two of the board, can sign any contract, agreement or document for the organisation.  
 
-The board has this right because the company law states that the board as the management of the company registered at the Chamber of Commerce, together with the company by-laws, can do so.  
+The board's right is grounded in company law that states that the board, as the management of the organisation registered at the Chamber of Commerce, together with the company by-laws, can do so.  
 Petronella has this right because it is mentioned with the company registration at the Chamber of Commerce, together with the company by-laws.  
 This is registered by the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.  
 
@@ -431,14 +431,15 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/1a3b2ca8-28fe-4ec2-81e0-d4979051e163)
+![image](https://github.com/user-attachments/assets/e7d41054-415b-438f-9a8e-9947f3bf33e3)
+
 
 
 In this first step it clearly states that:  
-> 1. The board has the right to sign jointly for the company if at least two board members sign.  
-> 2. And Petronella has the right to sign individually for the company.  
+- The board has the right to sign jointly for the organisation if at least two board members sign.  
+- And Petronella has the right to sign individually for the organisation.  
 
-The attributes of Authorisation rule needs some clarification.  
+The attributes of Signatory Rule needs some clarification.  
 > **authorises:** points to all the involved Posts that are (partly) authorised by this rule.
 > **joint approval:** is a boolean that states No if all involved Posts have full signatory rights by signing alone. It states Yes if there is at least one joint signage stated. So in our example it is Yes.
 > **jointType:** This is an Enumeration value
@@ -452,7 +453,7 @@ The attributes of Authorisation rule needs some clarification.
 > **number of authorised:** states the total number of Posts involved in this rule.  
 > **explicit posts:** is a boolean that states if the Authorisation Rule require explicit combination of Posts. This is the case in our example. (This attribute may be obsolete because the Enumeration already states this fact).  
 
-If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's and the board's **signatory rights at the company**. Together with the EUCC, where Petronella and the board members are mentioned as persons who can individually or jointly represent the company, a relying party can trust the credentials (once the persons holding the signatory rights attestation are matched with the persons mentioned on the EUCC).
+If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's and the board's **signatory rights at the company**. Together with the EUCC, where Petronella and the board members are mentioned as persons who can individually or jointly represent the company, a relying party can trust the credentials (once the persons holding the signatory rights attestation are matched with the persons mentioned on the EUCC). More on this later.
 
 
 > 2. The board and the CEO are registered as Signatory Rights holders of te company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
@@ -463,13 +464,13 @@ If we would add attributes like start and end date, some other administrative at
 title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
 
 
-class Authorisation <<Mixed Rights>> {
+class SignatoryRight <<Mixed Rights>> {
  is_grounded_in
  is_provided_by :
  has_rule :
 }
 
-class AuthorisationRule <<sign explicitly>> {
+class SignatoryRule <<sign explicitly>> {
  authorises :
  joint approval : [Y/<S>N</S>]
  jointType : ENUM {<S>Alone, All, One of,
@@ -538,7 +539,7 @@ class Organisation_ <<Chamber of Commerce>> {
 class Organisation <<TB Accounting Firm AB>> {
  EUID : SEBOLREG.556192-9323
  statutairyName : TB Accounting Firm AB
- has_authorisation
+ has_SignatoryRight
  has_post
 }
 
@@ -550,15 +551,15 @@ class Ground_ <<Organisation By-Laws>> {
  name: By-Laws
 }
 
-Authorisation::is_provided_by -left-> Post5 #line:DarkRed;text:DarkRed
-Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
-Authorisation::is_grounded_in -up-> Ground #line:DarkRed;text:DarkRed
-Authorisation::is_grounded_in -up-> Ground_ #line:DarkRed;text:DarkRed
-AuthorisationRule::authorises -right-> "alone" Post1 #line:DarkRed;text:DarkRed
+SignatoryRight::is_provided_by -left-> Post5 #line:DarkRed;text:DarkRed
+SignatoryRight::has_rule -right-> SignatoryRule #line:DarkRed;text:DarkRed
+SignatoryRight::is_grounded_in -up-> Ground #line:DarkRed;text:DarkRed
+SignatoryRight::is_grounded_in -up-> Ground_ #line:DarkRed;text:DarkRed
+SignatoryRule::authorises -right-> "alone" Post1 #line:DarkRed;text:DarkRed
 
 <> diamond
 
-AuthorisationRule::authorises - "at least 2" diamond #line:DarkRed;text:DarkRed
+SignatoryRule::authorises - "at least 2" diamond #line:DarkRed;text:DarkRed
 diamond - Post2 #line:DarkRed;text:DarkRed
 diamond - Post3 #line:DarkRed;text:DarkRed
 diamond - Post4 #line:DarkRed;text:DarkRed
@@ -567,7 +568,7 @@ Post1 -down-> Post2 #line:White
 Post2 -down-> Post3 #line:White
 Post3 -down-> Post4 #line:White
 
-Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
+Organisation::has_SignatoryRight -down-> SignatoryRight #line:DarkRed;text:DarkRed
 Organisation_::has_post -down-> Post5 #line:DarkRed;text:DarkRed
 Organisation::has_post -down-> Post1 #line:DarkRed;text:DarkRed
 
@@ -577,7 +578,7 @@ Post3::held_by_person -right-> Person3  #line:DarkRed;text:DarkRed
 Post4::held_by_person -right-> Person4  #line:DarkRed;text:DarkRed
 Post5::held_by_person -down-> Person5  #line:DarkRed;text:DarkRed
 
-class Authorisation #LightYellow;line:DarkRed;text:DarkRed
+class SignatoryRight #LightYellow;line:DarkRed;text:DarkRed
 interface Post1 #LightYellow;line:DarkRed;text:DarkRed
 interface Post2 #LightYellow;line:DarkRed;text:DarkRed
 interface Post3 #LightYellow;line:DarkRed;text:DarkRed
@@ -586,7 +587,7 @@ class Person1 #LightYellow;line:DarkRed;text:DarkRed
 class Person2 #LightYellow;line:DarkRed;text:DarkRed
 class Person3 #LightYellow;line:DarkRed;text:DarkRed
 class Person4 #LightYellow;line:DarkRed;text:DarkRed
-class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
+class SignatoryRule #LightYellow;line:DarkRed;text:DarkRed
 class Organisation #LightYellow;line:DarkRed;text:DarkRed
 
 interface Post5 #LightGreen;line:DarkGreen;text:DarkGreen
@@ -601,7 +602,8 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/e408e124-8b6c-4a8e-9c49-8a95c3b9237b)
+![image](https://github.com/user-attachments/assets/87b39fa2-8dbf-438c-8b5d-f238a57e9c1e)
+
 
 This second step reaffirms the authority to sign. According to company law, board members are authorized to sign, while the company's bylaws specify that either at least two board members or Petronella, as director/owner, must sign. This authority is further validated and documented by the clerk of the Chamber of Commerce, who registers the company and its essential details. Here, we see the minimal information required to confirm a company’s signatory rights, verified by a principal authority.
 
