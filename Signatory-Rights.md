@@ -2,7 +2,7 @@
 
 4th of November 2024
 
-updated 4th of November 2024
+updated 8th of November 2024
 
 # Table of Contents
 
@@ -41,22 +41,22 @@ company registration offices as authentic sources for the LPID](#41-trust-requir
 ## 1.1 Scope
 
 This document is the Signatory Rights Rulebook.
-It contains requirements specific to the Signatory Rights and its issuance process.
+It contains a description of Signatory Rights, the requirements specific to the Signatory Rights, and its issuance process.
 This Rulebook contains the following topics: elaboration on Signatory Rights, a reference to the attributes, a reference to the generic Signatory Rights issuance process, and Trust Infrastructure details.
 
 ## 1.2 Elaboration on Signatory Rights (SR)
 
-The meaning of Signatory Rights (SR) reaches further than what we use here. In our context Signatory Rights are stated as follows: **the signing authority or attorney under Corporate Signatory Rights is authorised to sign on behalf of the company, either individually or jointly and is registered at the Chamber of Commerce under Company Law**.
+The meaning of Signatory Rights (SR) reaches further than what we use here. In our context Signatory Rights are stated as follows: **the signing authority or attorney under Corporate Signatory Rights is authorised to sign on behalf of the company, either individually or jointly and is registered at the Chamber of Commerce or other national registry under Company Law**.
 
-Any other restriction or delegation can also be stated in a Signatory Rule, but will be called Power of Attorney, Mandate or Authorisation.
+Any restriction or delegation that can be stated in a Signatory Rights document will be captured in an extension of the Signatory Rights model, being Power of Attorney, Mandate or Authorisation.
 
 ### 1.2.1 Full Signatory Rights
 
-Full Signatory Rights is the case when a single person can individually sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a Sole Trader or a small company with one owner for instance.
+**Full Signatory Rights** apply when a single individual has the authority to independently sign any contract or document on behalf of a company, as recorded in the Chamber of Commerce or relevant registry. This setup is common for sole proprietors or small companies with a single owner, for example.
 
 **Example**  
-Petronella Malteskog is the director and owner of TB Accounting Firm AB and has the signatory rights of her company. This means, she can sign any contract, agreement or document for her company. She has this right because the company law states that she as the sole owner of the company registered at the Chamber of Commerce can do so.
-She registered her company at the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.
+
+Petronella Malteskog is the director and sole owner of TB Accounting Firm AB, holding full signatory rights for the company. This grants her the authority to sign any contract, agreement, or document on behalf of the business. Her right to sign independently is grounded in company law, which allows sole owners of registered companies to act in this capacity. Her registration was processed by clerk Bernt Herman Ört, who followed standard procedures to enter the company in the registry.  
 
 We will translate this into a model in a few steps:
 > 1. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
@@ -114,9 +114,12 @@ hide circle
 
 ![image](https://github.com/user-attachments/assets/6ec5dafd-bce0-4a09-9b4b-e4c760363b5d)
 
-In this first step it clearly states that Petronella has the right to sign individually for her company. If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's **signatory rights at het company**. Together with the EUCC, where she is mentioned as a person who can individually represent her company, a relying party can trust the credentials (once the person holding the signatory rights attestation is matched with the person mentioned on the EUCC).
+In this first step it clearly states that Petronella has the right to sign individually for her company.  
 
-> 2. She registered her company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
+If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's **signatory rights at het company**. Together with the EUCC, where she is mentioned as a person who can individually represent her company, a relying party can trust the credentials (once the person holding the signatory rights attestation is matched with the person mentioned on the EUCC).  
+More on that later.
+
+> 2. Petronella registered her company with the clerk, Bernt Herman Ört, at the Chamber of Commerce. Brent followed local procedures when entering her in the registry making Petronella's Signatory Rights official.
 
 <!--
 ```
