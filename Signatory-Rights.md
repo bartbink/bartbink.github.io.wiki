@@ -207,8 +207,14 @@ Here we see **the minimal information needed to state signatory rights at a comp
 
 > 3. Completing the details, and making the model robust.  
 
-To complete the credential model, additional attributes are needed. The following attributes are added:  
-  * 
+To complete the credential model, additional attributes are needed. Also the model is generalised as a class model. For diagram purposes some classes, like Organisation, Post and Person, are repeated in the diagram for readability purposes.  
+
+The following things are added to Signatory Right an Signatory Rule:  
+- start date and end date: to ensure the temporal nature of a signatory right.
+- name: to add meaning to a right and a rule
+- the light yellow entities are the minimum entities to define a signatory right as mentioned on a EUCC.
+- cardinalities are added for a stricter model
+- the light green entities are optional in most member states. They declare how the signatory rights are grounded and embedded in company law.
 
 <!--
 ```
