@@ -207,8 +207,100 @@ Here we see **the minimal information needed to state signatory rights at a comp
 
 > 3. Completing the details, and making the model robust.  
 
-To complete the credential model, additional attributes are needed. The following attributes are added:
-* 
+To complete the credential model, additional attributes are needed. The following attributes are added:  
+  * 
+
+<!--
+```
+@startuml
+title Signatory Rights model
+
+class SignatoryRight {
+ name : string
+ is_grounded_in
+ is_provided_by :
+ has_rule :
+ start date : date time
+ end date : date time
+}
+
+class SignatoryRule {
+ name : string
+ authorises :
+ joint approval : [Y/N]
+ jointType : ENUM {Alone, All, One of,
+ Majority, At Least x of, explicitly}
+ number of mandatees : Integer
+ explicit_posts : [Y/N]
+ start date : datetime
+ end date : date time
+}
+
+interface Post_ {
+ name : string
+ held_by_person :
+}
+
+interface Post {
+ name : string
+ held_by_person :
+}
+
+class Person_ {
+ full name : string
+}
+
+class Person {
+ full name : string
+}
+
+class Organisation_ {
+ EUID : string
+ statutairyName : string
+ has_post :
+ has_signatory_right :
+}
+
+class Organisation {
+ EUID : string
+ statutairyName : string
+ has_post :
+ has_signatory_right :
+}
+
+class Ground {
+ name: string
+}
+
+SignatoryRight::is_provided_by -left-> Post_ #line:DarkGreen;text:DarkGreen
+SignatoryRight::has_rule -right-> SignatoryRule #line:DarkRed;text:DarkRed
+SignatoryRule::authorises -right-> Post #line:DarkRed;text:DarkRed
+SignatoryRight::is_grounded_in -up-> Ground #line:DarkGreen;text:DarkGreen
+Organisation::has_post -down-> Post #line:DarkRed;text:DarkRed
+Organisation::has_signatory_right -down-> SignatoryRight #line:DarkRed;text:DarkRed
+Organisation_::has_post -down-> Post_ #line:DarkGreen;text:DarkGreen
+Post::held_by_person -down-> Person  #line:DarkRed;text:DarkRed
+Post_::held_by_person -down-> Person_  #line:DarkGreen;text:DarkGreen
+
+class SignatoryRight #LightYellow;line:DarkRed;text:DarkRed
+interface Post #LightYellow;line:DarkRed;text:DarkRed
+class Person #LightYellow;line:DarkRed;text:DarkRed
+class SignatoryRule #LightYellow;line:DarkRed;text:DarkRed
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
+
+class Ground #LightGreen;line:DarkGreen;text:DarkGreen
+interface Post_ #LightGreen;line:DarkGreen;text:DarkGreen
+class Person_ #LightGreen;line:DarkGreen;text:DarkGreen
+class Organisation_ #LightGreen;line:DarkGreen;text:DarkGreen
+
+hide circle
+
+@enduml
+```
+-->
+
+![image](https://github.com/user-attachments/assets/4bd3288a-ff20-405b-ba89-21f1dab49864)
+
 
 ### 1.2.2 Joint Signatory Rights
 
