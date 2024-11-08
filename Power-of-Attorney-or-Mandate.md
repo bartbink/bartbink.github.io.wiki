@@ -705,7 +705,9 @@ The goal of the Signatory Rights attestation is for relying parties to ensure tr
 
 The Signatory Rights ensures those two factors and therefore that a Person Representing a Company is trustworthy. 
 
-## 1.4 Key words
+to be added, PoA chaining all the way up to the Full Signatory Rights.
+
+## 1.4 [I'm here] Key words
 
 This document uses the capitalized key words 'SHALL', 'SHOULD' and 'MAY' as specified in \[RFC 2119\], i.e., to indicate requirements,
 recommendations and options specified in this document.
