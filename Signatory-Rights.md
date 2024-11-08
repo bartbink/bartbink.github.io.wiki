@@ -461,7 +461,7 @@ If we would add attributes like start and end date, some other administrative at
 <!--
 ```
 @startuml
-title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
+title Petronella Malteskog and the board heve signatory rights registered and therefor grounded in Company Law and Bylaws
 
 
 class SignatoryRight <<Mixed Rights>> {
@@ -605,7 +605,31 @@ hide circle
 ![image](https://github.com/user-attachments/assets/87b39fa2-8dbf-438c-8b5d-f238a57e9c1e)
 
 
-This second step reaffirms the authority to sign. According to company law, board members are authorized to sign, while the company's bylaws specify that either at least two board members or Petronella, as director/owner, must sign. This authority is further validated and documented by the clerk of the Chamber of Commerce, who registers the company and its essential details. Here, we see the minimal information required to confirm a company’s signatory rights, verified by a principal authority.
+This second step provides us with the grounds of the right to sign. Since the company law and bylaws state that the board can sign any document or agreement if at least two members sign, and Petronella in her role as CEO can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the organisation and the accompanying details in the register. Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal as is mandatory in France**.
+
+> 3. Completing the details, and making the model robust.
+
+To complete the credential model, additional attributes are needed. Also the model is generalised as a class model. For diagram purposes some classes, like Organisation, Post and Person, are repeated in the diagram for readability purposes.
+
+The following things are added to Signatory Right an Signatory Rule:
+
+- start date and end date: to ensure the temporal nature of a signatory right.
+- name: to add meaning to a right and a rule
+- the light yellow entities are the minimum entities to define a signatory right as mentioned on a EUCC.
+- cardinalities are added for a stricter model
+- the light green entities are optional in most member states. They declare how the signatory rights are grounded and embedded in company law.
+
+> **NOTE:** An organisation can not sign a document or a contract. It is always a person who is signing for a company. This is a legal matter to be able to trace back the signing to a person acting on behalf of an organisation.  
+
+
+
+
+
+
+
+
+
+
 
 ## 1.3 Goal of the Signatory Rights attestation
 
