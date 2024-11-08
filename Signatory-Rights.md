@@ -203,7 +203,12 @@ hide circle
 ![image](https://github.com/user-attachments/assets/9d029166-03fc-445f-9d76-52f5414d7b16)
 
 This second step provides us with the grounds of the right to sign. Since the company law states Petronella in her role as director/owner can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the company and the accompanying details in the register.
-Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal**.  
+Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal** as is mandatory in France.  
+
+> 3. Completing the details, and making the model robust.  
+
+To complete the credential model, additional attributes are needed. The following attributes are added:
+* 
 
 ### 1.2.2 Joint Signatory Rights
 
