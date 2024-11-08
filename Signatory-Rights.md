@@ -214,7 +214,9 @@ The following things are added to Signatory Right an Signatory Rule:
 - name: to add meaning to a right and a rule
 - the light yellow entities are the minimum entities to define a signatory right as mentioned on a EUCC.
 - cardinalities are added for a stricter model
-- the light green entities are optional in most member states. They declare how the signatory rights are grounded and embedded in company law.
+- the light green entities are optional in most member states. They declare how the signatory rights are grounded and embedded in company law.  
+
+> **NOTE:** An organisation can not sign a document or a contract. It is always a person who is signing for a company. This is a legal matter to be able to trace back the signing to a person acting on behalf of an organisation. 
 
 <!--
 ```
@@ -310,7 +312,7 @@ hide circle
 
 ### 1.2.2 Joint Signatory Rights
 
-Joint Signatory Rights is the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
+Joint Signatory Rights are the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
 
 **Example**  
 Petronella Malteskog is the appointed CEO of TB Accounting Firm AB by the board and has the signatory rights of the company. The board consisting of three people, Agnetha Fältskog,
