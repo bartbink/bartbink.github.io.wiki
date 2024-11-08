@@ -621,15 +621,9 @@ The following things are added to Signatory Right an Signatory Rule:
 
 > **NOTE:** An organisation can not sign a document or a contract. It is always a person who is signing for a company. This is a legal matter to be able to trace back the signing to a person acting on behalf of an organisation.  
 
+This leads to the same Signatory Rights model:
 
-
-
-
-
-
-
-
-
+![image](https://github.com/user-attachments/assets/f9ac428a-1f34-4084-bcb4-aedfe3363c96)
 
 ## 1.3 Goal of the Signatory Rights attestation
 
