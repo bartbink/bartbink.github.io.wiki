@@ -2,7 +2,7 @@
 
 6th of November 2024
 
-updated 6th of November 2024
+updated 15th of November 2024
 
 # Table of Contents
 
@@ -40,22 +40,24 @@ company registration offices as authentic sources for the LPID](#41-trust-requir
 
 ## 1.1 Scope
 
-This document is the Power of Attorney or Mandate Rulebook.
-It contains requirements specific to the Power of Attorney and its issuance process.
-This Rulebook contains the following topics: elaboration on Power of Attorney, a reference to the attributes, a reference to the generic Power of Attorney issuance process, and Trust Infrastructure details.
+This document is the Full Power of Attorney (or Mandate) Rulebook.
+It contains requirements specific to the Full Power of Attorney and its issuance process.
+This Rulebook contains the following topics: elaboration on Full Power of Attorney, a reference to the attributes, a reference to the Full Power of Attorney issuance process, and Trust Infrastructure details.
 
-## 1.2 Elaboration on Power of Attorney
+## 1.2 Elaboration on Full Power of Attorney
 
-The meaning of Power of Attorney in our context is stated as follows: **the authority to act for an organisation or another person in specified matters**.
+The meaning of Power of Attorney or Mandate in our context is stated as follows: **the authority to solely act for an organisation (or another person comes later) in all matters**.
 
 The Power of Attorney, Mandate or Authorisation extends Signatory Rights from a model point of view. The key point is that one person, who has an authorisation, authorises an other person to act on his or her behalf. If this person is in a role of representing an organisation, the next person can be authorised to represent the organisation in a specific matter.
+
+From here we will call it Mandate.
 
 The designation of the two persons can be the following:
 > * a mandator mandates a mandatee.
 > * a principal appoints an attorney (not to be confused with a solicitor).
 > * an authority authorises an agent.
 
-From here on we will use the following: **a mandator mandates a mandatee**.
+We will not use this part in the model. This model is the minimum a relaying party needs to trust a person has power of attorney.
 
 ### 1.2.1 A mandate
 
@@ -95,7 +97,6 @@ title A power of attorney to open and manage a bank account
 class Mandate <<Mixed Rights>> {
  is_mandated_by :
  has_rule :
- has_a_scope :
 }
 
 class MandateRule <<sign explicitly>> {
@@ -105,10 +106,6 @@ class MandateRule <<sign explicitly>> {
  <S>Majority, At Least x of, explicitly</S>}
  number of authorised : 1
  explicit_posts : [<S>Y</S>/N]
-}
-
-interface Mandator <<Steven>> {
- name : Steven Pickard Brouwer
 }
 
 interface Mandatee <<Anil>> {
@@ -121,13 +118,7 @@ class Organisation <<M/s A & B Co. Ltd.>> {
  has_Mandate :
 }
 
-class Scope <<opening bank account>> {
-name : opening and\nmanaging a bank account
-}
-
 Mandate::has_rule -right-> MandateRule #line:DarkRed;text:DarkRed
-Mandate::is_mandated_by -left-> Mandator #line:DarkRed;text:DarkRed
-Mandate::has_a_scope -down-> Scope #line:DarkRed;text:DarkRed
 
 MandateRule::mandates -right-> Mandatee #line:DarkRed;text:DarkRed
 
@@ -135,11 +126,9 @@ Organisation::has_Mandate -down-> Mandate #line:DarkRed;text:DarkRed
 
 
 class Mandate #LightYellow;line:DarkRed;text:DarkRed
-interface Mandator #LightYellow;line:DarkRed;text:DarkRed
 interface Mandatee #LightYellow;line:DarkRed;text:DarkRed
 class MandateRule #LightYellow;line:DarkRed;text:DarkRed
 class Organisation #LightYellow;line:DarkRed;text:DarkRed
-class Scope #LightYellow;line:DarkRed;text:DarkRed
 
 
 hide circle
@@ -148,547 +137,78 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/f4371435-3e9b-436f-b0d2-b3cb937296f6)
-
-
-
-
-> 2. make it robust.
-
-<!--
-```
-@startuml
-title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
-
-
-class Authorisation <<Full Rights>> {
- has_rule :
-}
-
-class AuthorisationRule <<sign individually>> {
- authorises :
- joint approval : [<S>Y</S>/N]
-}
-
-interface Post <<Director>> {
- name : Director
- has_role
- held_by_person :
-}
-
-class Person <<Petronella>> {
- full name : Petronella Malteskog
-}
-
-class Organisation <<TB Accounting Firm AB>> {
- EUID : SEBOLREG.556192-9323
- statutairyName : TB Accounting Firm AB
- has_authorisation
- has_post
-}
-
-Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
-AuthorisationRule::authorises -right-> Post #line:DarkRed;text:DarkRed
-Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
-Organisation::has_post -down-> Post #line:DarkRed;text:DarkRed
-Post::held_by_person -down-> Person  #line:DarkRed;text:DarkRed
-
-class Authorisation #LightYellow;line:DarkRed;text:DarkRed
-interface Post #LightYellow;line:DarkRed;text:DarkRed
-class Person #LightYellow;line:DarkRed;text:DarkRed
-class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
-class Organisation #LightYellow;line:DarkRed;text:DarkRed
-
-
-hide circle
-
-@enduml
-```
--->
-
-![image](https://github.com/user-attachments/assets/6ec5dafd-bce0-4a09-9b4b-e4c760363b5d)
+![image](https://github.com/user-attachments/assets/4963847c-c928-40ac-a31d-86ce0df53b63)
 
 In this first step it clearly states that Petronella has the right to sign individually for her company. If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's **signatory rights at het company**. Together with the EUCC, where she is mentioned as a person who can individually represent her company, a relying party can trust the credentials (once the person holding the signatory rights attestation is matched with the person mentioned on the EUCC).
 
-> 2. She registered her company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
-
-<!--
-```
-@startuml
-title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
-
-
-class Authorisation <<Full Rights>> {
- is_grounded_in
- is_provided_by :
- has_rule :
-}
-
-class AuthorisationRule <<sign individually>> {
- authorises :
- joint approval : [<S>Y</S>/N]
-}
-
-interface Post_ <<Clerk>> {
- name : Clerk
- held_by_person :
-}
-
-interface Post <<Director>> {
- name : Director
- held_by_person :
-}
-
-class Person_ <<Bernt>> {
- full name : Bernt Herman Ört
-}
-
-class Person <<Petronella>> {
- full name : Petronella Malteskog
-}
-
-class Organisation_ <<Chamber of Commerce>> {
- EUID : SEBOLREG.100000-0001
- statutairyName : Chamber of Commerce
- has_post
-}
-
-class Organisation <<TB Accounting Firm AB>> {
- EUID : SEBOLREG.556192-9323
- statutairyName : TB Accounting Firm AB
- has_authorisation
- has_post
-}
-
-class Ground <<Company Law>> {
- name: Company Law
-}
-
-Authorisation::is_provided_by -left-> Post_ #line:DarkRed;text:DarkRed
-Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
-AuthorisationRule::authorises -right-> Post #line:DarkRed;text:DarkRed
-Authorisation::is_grounded_in -up-> Ground #line:DarkRed;text:DarkRed
-Organisation::has_post -down-> Post #line:DarkRed;text:DarkRed
-Organisation_::has_post -down-> Post_ #line:DarkRed;text:DarkRed
-Post::held_by_person -down-> Person  #line:DarkRed;text:DarkRed
-Post_::held_by_person -down-> Person_  #line:DarkRed;text:DarkRed
-
-class Authorisation #LightYellow;line:DarkRed;text:DarkRed
-interface Post #LightYellow;line:DarkRed;text:DarkRed
-class Person #LightYellow;line:DarkRed;text:DarkRed
-class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
-class Organisation #LightYellow;line:DarkRed;text:DarkRed
-
-class Ground #LightGreen;line:DarkGreen;text:DarkGreen
-interface Post_ #LightGreen;line:DarkGreen;text:DarkGreen
-class Person_ #LightGreen;line:DarkGreen;text:DarkGreen
-class Organisation_ #LightGreen;line:DarkGreen;text:DarkGreen
-
-hide circle
-
-@enduml
-
-```
--->
-
-![image](https://github.com/user-attachments/assets/9d029166-03fc-445f-9d76-52f5414d7b16)
-
-This second step provides us with the grounds of the right to sign. Since the company law states Petronella in her role as director/owner can sign, it is confirmed by the clerk of the chamber of commerce as a principal by entering the company and the accompanying details in the register.
-Here we see **the minimal information needed to state signatory rights at a company confirmed by a principal**.  
-
-
-
-### 1.2.2 Joined Mandate
-
-
-Joint Signatory Rights is the case when a multiple of persons can jointly sign any contract or document for a company and this is registered at the Chamber of Commerce / registry. This can be the case for a small or large company with multiple owners, a board or management for instance.
-
-**Example**  
-Petronella Malteskog is the appointed CEO of TB Accounting Firm AB by the board and has the signatory rights of the company. The board consisting of three people, Agnetha Fältskog,
-Björn Ulvaeus and Benny Andersson. The board also has signatory rights if at least two of the three members sign. This means, Petronella or at least two of the board, can sign any contract, agreement or document for her company.  
-
-The board has this right because the company law states that the board as the management of the company registered at the Chamber of Commerce, together with the company by-laws, can do so.  
-Petronella has this right because it is mentioned with the company registration at the Chamber of Commerce, together with the company by-laws.  
-This is registered by the clerk, Bernt Herman Ört, who followed local procedures when entering her in the registry.  
-
-We will translate this into a model in a few steps:
-> 1. TB Accounting Firm AB has a Rule that gives the CEO, a Post held by Petronella Malteskog, and all the members of the board when signing jointly by at least two members, the Authorisation to, individually and jointly respectively, sign on behalf of her company.
-
-<!--
-```
-@startuml
-title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
-
-
-class Authorisation <<Mixed Rights>> {
- has_rule :
-}
-
-class AuthorisationRule <<sign explicitly>> {
- authorises :
- joint approval : [Y/<S>N</S>]
- jointType : ENUM {<S>Alone, All, One of,
- <S>Majority, At Least x of</S>, explicitly}
- number of mandatees : 4
- explicit_posts : [Y/<S>N</S>]
-}
-
-interface Post1 <<Director>> {
- name : CEO
- has_role
- held_by_person :
-}
-
-interface Post2 <<Board member 1>> {
- name : Chair of the board
- has_role
- held_by_person :
-}
-
-interface Post3 <<Board member 2>> {
- name : Treasurer of the board
- has_role
- held_by_person :
-}
-
-interface Post4 <<Board member 3>> {
- name : Technology Chair
- has_role
- held_by_person :
-}
-class Person1 <<Petronella>> {
- full name : Petronella Malteskog
-}
-
-class Person2 <<Agnetha>> {
- full name : Agnetha Fältskog
-}
-
-class Person3 <<Björn>> {
- full name : Björn Ulvaeus
-}
-
-class Person4 <<Benny>> {
- full name : Benny Andersson
-}
-
-class Organisation <<TB Accounting Firm AB>> {
- EUID : SEBOLREG.556192-9323
- statutairyName : TB Accounting Firm AB
- has_authorisation
- has_post
-}
-
-Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
-
-AuthorisationRule::authorises -right-> "alone" Post1 #line:DarkRed;text:DarkRed
-
-<> diamond
-
-AuthorisationRule::authorises - "at least 2" diamond #line:DarkRed;text:DarkRed
-diamond - Post2 #line:DarkRed;text:DarkRed
-diamond - Post3 #line:DarkRed;text:DarkRed
-diamond - Post4 #line:DarkRed;text:DarkRed
-
-Post1 -down-> Post2 #line:White
-Post2 -down-> Post3 #line:White
-Post3 -down-> Post4 #line:White
-
-Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
-Organisation::has_post -down-> Post1 #line:DarkRed;text:DarkRed
-Post1::held_by_person -right-> Person1  #line:DarkRed;text:DarkRed
-Post2::held_by_person -right-> Person2  #line:DarkRed;text:DarkRed
-Post3::held_by_person -right-> Person3  #line:DarkRed;text:DarkRed
-Post4::held_by_person -right-> Person4  #line:DarkRed;text:DarkRed
-
-class Authorisation #LightYellow;line:DarkRed;text:DarkRed
-interface Post1 #LightYellow;line:DarkRed;text:DarkRed
-interface Post2 #LightYellow;line:DarkRed;text:DarkRed
-interface Post3 #LightYellow;line:DarkRed;text:DarkRed
-interface Post4 #LightYellow;line:DarkRed;text:DarkRed
-class Person1 #LightYellow;line:DarkRed;text:DarkRed
-class Person2 #LightYellow;line:DarkRed;text:DarkRed
-class Person3 #LightYellow;line:DarkRed;text:DarkRed
-class Person4 #LightYellow;line:DarkRed;text:DarkRed
-class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
-class Organisation #LightYellow;line:DarkRed;text:DarkRed
-
-
-hide circle
-
-@enduml
-```
--->
-
-![image](https://github.com/user-attachments/assets/1a3b2ca8-28fe-4ec2-81e0-d4979051e163)
-
-
-In this first step it clearly states that:  
-> 1. The board has the right to sign jointly for the company if at least two board members sign.  
-> 2. And Petronella has the right to sign individually for the company.  
-
-The attributes of Authorisation rule needs some clarification.  
-> **authorises:** points to all the involved Posts that are (partly) authorised by this rule.
-> **joint approval:** is a boolean that states No if all involved Posts have full signatory rights by signing alone. It states Yes if there is at least one joint signage stated. So in our example it is Yes.
-> **jointType:** This is an Enumeration value
-> * alone is chosen when all Posts can sign individually
-> * all is chosen when all Posts must jointly sign
-> * One of is chosen when one of the Posts is needed to sign
-> * Majority is chosen when a majority is needed to sign
-> * At least x of n is chosen when there is a minimum threshold of Posts to sign needed
-> * Explicitly is chosen if none of the above suits the Authorisation Rule and the signatures per Post can be stated explicitly. This is the case in our example.  
-
-> **number of authorised:** states the total number of Posts involved in this rule.  
-> **explicit posts:** is a boolean that states if the Authorisation Rule require explicit combination of Posts. This is the case in our example. (This attribute may be obsolete because the Enumeration already states this fact).  
+> 2. make it robust.
 
 If we would add attributes like start and end date, some other administrative attributes, **this would be the minimal information to state** Petronella's and the board's **signatory rights at the company**. Together with the EUCC, where Petronella and the board members are mentioned as persons who can individually or jointly represent the company, a relying party can trust the credentials (once the persons holding the signatory rights attestation are matched with the persons mentioned on the EUCC).
 
 
-> 2. The board and the CEO are registered as Signatory Rights holders of te company with the clerk, Bernt Herman Ört, at the Chamber of Commerce who followed local procedures when entering her in the registry.
-
 <!--
 ```
 @startuml
-title Petronella Malteskog can individually sign on behalf of TB Accounting Firm AB
+title Full Mandate model
 
-
-class Authorisation <<Mixed Rights>> {
+class Mandate {
+ name : string
  is_grounded_in
  is_provided_by :
  has_rule :
+ start_date : date time
+ end_date : date time
 }
 
-class AuthorisationRule <<sign explicitly>> {
+class MandateRule {
+ name : string
  authorises :
- joint approval : [Y/<S>N</S>]
- jointType : ENUM {<S>Alone, All, One of,
- <S>Majority, At Least x of</S>, explicitly}
- number of authorised : 4
- explicit_posts : [Y/<S>N</S>]
+ joint approval : [Y/<s>N</s>]
+ jointType : ENUM {Alone, <s>All, One of,
+ <s>Majority, At Least x of, explicitly</s>}
+ number of mandatees : Integer
+ explicit_posts : [<s>Y/</s>N]
+ start_date : datetime
+ end_date : date time
 }
 
-interface Post1 <<Director>> {
- name : CEO
- has_role
+interface Post {
+ code : <string>
+ name : <string>
+ held_by_organisation :
+ has_role :
  held_by_person :
 }
 
-interface Post2 <<Board member 1>> {
- name : Chair of the board
- has_role
- held_by_person :
+class Role {
+ name :
+ in_organisation :
 }
 
-interface Post3 <<Board member 2>> {
- name : Treasurer of the board
- has_role
- held_by_person :
+class Person {
+ full name : string
 }
 
-interface Post4 <<Board member 3>> {
- name : Technology Chair
- has_role
- held_by_person :
+class Organisation {
+ EUID : string
+ statutairyName : string
+ has_mandate :
 }
 
-interface Post5 <<Clerk>> {
- name : Clerk
- held_by_person :
-}
-
-
-
-class Person1 <<Petronella>> {
- full name : Petronella Malteskog
-}
-
-class Person2 <<Agnetha>> {
- full name : Agnetha Fältskog
-}
-
-class Person3 <<Björn>> {
- full name : Björn Ulvaeus
-}
-
-class Person4 <<Benny>> {
- full name : Benny Andersson
-}
-
-class Person5 <<Bernt>> {
- full name : Bernt Herman Ört
-}
-
-class Organisation_ <<Chamber of Commerce>> {
- EUID : SEBOLREG.100000-0001
- statutairyName : Chamber of Commerce
- has_post
-}
-
-class Organisation <<TB Accounting Firm AB>> {
- EUID : SEBOLREG.556192-9323
- statutairyName : TB Accounting Firm AB
- has_authorisation
- has_post
-}
-
-class Ground <<Company Law>> {
- name: Company Law
-}
-
-class Ground_ <<Organisation By-Laws>> {
- name: By-Laws
-}
-
-Authorisation::is_provided_by -left-> Post5 #line:DarkRed;text:DarkRed
-Authorisation::has_rule -right-> AuthorisationRule #line:DarkRed;text:DarkRed
-Authorisation::is_grounded_in -up-> Ground #line:DarkRed;text:DarkRed
-Authorisation::is_grounded_in -up-> Ground_ #line:DarkRed;text:DarkRed
-AuthorisationRule::authorises -right-> "alone" Post1 #line:DarkRed;text:DarkRed
-
-<> diamond
-
-AuthorisationRule::authorises - "at least 2" diamond #line:DarkRed;text:DarkRed
-diamond - Post2 #line:DarkRed;text:DarkRed
-diamond - Post3 #line:DarkRed;text:DarkRed
-diamond - Post4 #line:DarkRed;text:DarkRed
-
-Post1 -down-> Post2 #line:White
-Post2 -down-> Post3 #line:White
-Post3 -down-> Post4 #line:White
-
-Organisation::has_authorisation -down-> Authorisation #line:DarkRed;text:DarkRed
-Organisation_::has_post -down-> Post5 #line:DarkRed;text:DarkRed
-Organisation::has_post -down-> Post1 #line:DarkRed;text:DarkRed
-
-Post1::held_by_person -right-> Person1  #line:DarkRed;text:DarkRed
-Post2::held_by_person -right-> Person2  #line:DarkRed;text:DarkRed
-Post3::held_by_person -right-> Person3  #line:DarkRed;text:DarkRed
-Post4::held_by_person -right-> Person4  #line:DarkRed;text:DarkRed
-Post5::held_by_person -down-> Person5  #line:DarkRed;text:DarkRed
-
-class Authorisation #LightYellow;line:DarkRed;text:DarkRed
-interface Post1 #LightYellow;line:DarkRed;text:DarkRed
-interface Post2 #LightYellow;line:DarkRed;text:DarkRed
-interface Post3 #LightYellow;line:DarkRed;text:DarkRed
-interface Post4 #LightYellow;line:DarkRed;text:DarkRed
-class Person1 #LightYellow;line:DarkRed;text:DarkRed
-class Person2 #LightYellow;line:DarkRed;text:DarkRed
-class Person3 #LightYellow;line:DarkRed;text:DarkRed
-class Person4 #LightYellow;line:DarkRed;text:DarkRed
-class AuthorisationRule #LightYellow;line:DarkRed;text:DarkRed
-class Organisation #LightYellow;line:DarkRed;text:DarkRed
-
-interface Post5 #LightGreen;line:DarkGreen;text:DarkGreen
-class Person5 #LightGreen;line:DarkGreen;text:DarkGreen
-class Organisation_ #LightGreen;line:DarkGreen;text:DarkGreen
-class Ground #LightGreen;line:DarkGreen;text:DarkGreen
-class Ground_ #LightGreen;line:DarkGreen;text:DarkGreen
-
-hide circle
-
-@enduml
-```
--->
-
-![image](https://github.com/user-attachments/assets/e408e124-8b6c-4a8e-9c49-8a95c3b9237b)
-
-This second step reaffirms the authority to sign. According to company law, board members are authorized to sign, while the company's bylaws specify that either at least two board members or Petronella, as director/owner, must sign. This authority is further validated and documented by the clerk of the Chamber of Commerce, who registers the company and its essential details. Here, we see the minimal information required to confirm a company’s signatory rights, verified by a principal authority.
-
-### 1.2.3 Chained Power of Attorney
-
-<!--
-```
-@startuml
-title A power of attorney chained to the signatory
-
-class Mandate <<Mixed Rights>> {
- is_grounded_in :
- is_mandated_by :
- has_rule :
-}
-
-class Autorisation <<Full Rights>> {
- is_grounded_in :
- is_provided_by :
- has_rule :
-}
-
-class MandateRule <<sign explicitly>> {
- authorises :
- joint approval : [<S>Y</S>/N]
- jointType : ENUM {Alone, <S>All, One of,
- <S>Majority, At Least x of, explicitly</S>}
- number of authorised : 1
- explicit_posts : [<S>Y</S>/N]
- is_delegable : [<S>Y</S>/N]
-}
-
-class AuthorisationRule_ <<sign explicitly>> {
- mandates :
- joint approval : [<S>Y</S>/N]
- jointType : ENUM {Alone, <S>All, One of,
- <S>Majority, At Least x of, explicitly</S>}
- number of authorised : 3
- explicit_posts : [<S>Y</S>/N]
- is_delegable : [Y/<S>N</S>]
-}
-
-interface Mandator <<Steven>> {
- name : Steven Pickard Brouwer
-}
-
-interface Post_ <<Brian>> {
- name : Brian Greenfield
-}
-
-interface Mandatee <<Anil>> {
- name : Anil Mehta
-}
-
-interface PostA <<Steven>> {
- name : Steven Pickard Brouwer
-}
-
-interface PostB <<Arthur>> {
- name : Arthur Bol
-}
-
-interface PostC <<Teun>> {
- name : Teun Korevaar
-}
-
-interface Ground {
- name : Company Law
-}
-
-Mandate::is_grounded_in -up-> Autorisation #line:DarkRed;text:DarkRed
-Mandate::has_rule -right-> MandateRule #line:DarkRed;text:DarkRed
-Mandate::is_mandated_by -left-> Mandator #line:DarkRed;text:DarkRed
-
-MandateRule::authorises -right-> Mandatee #line:DarkRed;text:DarkRed
-
-Autorisation::is_grounded_in -up-> Ground #line:DarkGreen;text:DarkGreen
-Autorisation::has_rule -right-> AuthorisationRule_ #line:DarkGreen;text:DarkGreen
-Autorisation::is_provided_by -left-> Post_ #line:DarkGreen;text:DarkGreen
-
-AuthorisationRule_::mandates -up-> PostA #line:DarkGreen;text:DarkGreen
-AuthorisationRule_::mandates -right-> PostB #line:DarkGreen;text:DarkGreen
-AuthorisationRule_::mandates -down-> PostC #line:DarkGreen;text:DarkGreen
-
-PostA -down-> PostB #line:White
-PostB -down-> PostC #line:White
+Mandate::has_rule -right-> "1..n" MandateRule #line:DarkRed;text:DarkRed :"       "
+MandateRule::authorises -right-> "1..n" Post #line:DarkRed;text:DarkRed :"       "
+Organisation::has_mandate -down-> "1..n" Mandate #line:DarkRed;text:DarkRed
+Post::held_by_person -down-> "1..n" Person  #line:DarkRed;text:DarkRed
+Post::has_role -right-> "0..n" Role #line:DarkRed;text:DarkRed :"       "
+Post::held_by_organisation -left-> "0..1" Organisation #line:DarkRed;text:DarkRed
+Role::in_organisation "1" -down-> "1" Organisation #line:DarkRed;text:DarkRed
 
 class Mandate #LightYellow;line:DarkRed;text:DarkRed
-interface Mandator #LightYellow;line:DarkRed;text:DarkRed
-interface Mandatee #LightYellow;line:DarkRed;text:DarkRed
+interface Post #LightYellow;line:DarkRed;text:DarkRed
+class Person #LightYellow;line:DarkRed;text:DarkRed
+class Role #LightYellow;line:DarkRed;text:DarkRed
 class MandateRule #LightYellow;line:DarkRed;text:DarkRed
-class Autorisation #LightGreen;line:DarkGreen;text:DarkGreen
-class Post_ #LightGreen;line:DarkGreen;text:DarkGreen
-class AuthorisationRule_ #LightGreen;line:DarkGreen;text:DarkGreen
-class Ground #LightGreen;line:DarkGreen;text:DarkGreen
-class PostA #LightGreen;line:DarkGreen;text:DarkGreen
-class PostB #LightGreen;line:DarkGreen;text:DarkGreen
-class PostC #LightGreen;line:DarkGreen;text:DarkGreen
+class Organisation #LightYellow;line:DarkRed;text:DarkRed
 
 hide circle
 
@@ -696,13 +216,12 @@ hide circle
 ```
 -->
 
-![image](https://github.com/user-attachments/assets/09876466-92fa-4872-8ea5-a736c7f98ebe)
+![image](https://github.com/user-attachments/assets/ca13ab67-8b04-4553-b20a-2aaadff570f3)
 
 
+## 1.3 Goal of the Mandate attestation
 
-## 1.3 Goal of the Signatory Rights attestation
-
-The goal of the Signatory Rights attestation is for relying parties to ensure trust in a person representing an organisation and who is the Holder of the Signatory Rights by 
+The goal of the Mandate attestation is for relying parties to ensure trust in a person representing an organisation and who is the Holder of the **Signatory Rights by** 
    1\) verifying the integrity of the Signatory Rights. This could for example be done by verifying trusted lists or technical controls against schema.
 
    2\) validating the Signatory Rights. Validating includes checking that the Signatory Rights is not altered or revoked
