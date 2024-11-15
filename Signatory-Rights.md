@@ -1,8 +1,8 @@
-# DRAFT Signatory Rights Rulebook DRAFT
+# DRAFT Full Signatory Rights Rulebook DRAFT
 
 4th of November 2024
 
-updated 8th of November 2024
+updated 15th of November 2024
 
 # Table of Contents
 
@@ -40,14 +40,15 @@ company registration offices as authentic sources for the LPID](#41-trust-requir
 
 ## 1.1 Scope
 
-This document is the Signatory Rights Rulebook.
-It contains a description of Signatory Rights, the requirements specific to the Signatory Rights, and its issuance process.
-This Rulebook contains the following topics: elaboration on Signatory Rights, a reference to the attributes, a reference to the generic Signatory Rights issuance process, and Trust Infrastructure details.
+This document is the Full Signatory Rights Rulebook with the minimum of attributes.
+It contains a description of Full Signatory Rights, the requirements for the individual Full Signatory Rights, and its issuance process.
+This Rulebook contains the following topics: elaboration on the individual Full Signatory Rights, a reference to the attributes, a reference to the generic Full Signatory Rights issuance process, and Trust Infrastructure details.
 
-## 1.2 Elaboration on Signatory Rights (SR)
+## 1.2 Elaboration on Full Signatory Rights (SR)
 
-The meaning of Signatory Rights (SR) reaches further than what we use here. In our context Signatory Rights are stated as follows: **the signing authority or attorney under Corporate Signatory Rights is authorised to sign on behalf of the company, either individually or jointly and is registered at the Chamber of Commerce or other national registry under Company Law**.
+The meaning of Full Signatory Rights (SR) reaches further than what we use here. In our context Full Signatory Rights are stated as follows: **the signing authority or attorney under Corporate Signatory Rights is authorised to sign individually on behalf of the company, and is registered at the Chamber of Commerce or other national registry under Company Law**.
 
+Joint Signatory Rights and Signatory Rights with the complete attributes will be stated separately.  
 Any restriction or delegation that can be stated in a Signatory Rights document will be captured in an extension of the Signatory Rights model, being Power of Attorney, Mandate or Authorisation.
 
 ### 1.2.1 Full Signatory Rights
@@ -56,7 +57,7 @@ Any restriction or delegation that can be stated in a Signatory Rights document 
 
 **Example**  
 
-Petronella Malteskog is the director and sole owner of TB Accounting Firm AB, holding full signatory rights for the company. This grants her the authority to sign any contract, agreement, or document on behalf of the business. Her right to sign independently is grounded in company law, which allows sole owners of registered companies to act in this capacity. Her registration was processed by clerk Bernt Herman Ört, who followed standard procedures to enter the company in the registry.  
+Petronella Malteskog is the director and sole owner of TB Accounting Firm AB, holding full signatory rights for the company. This grants her the authority to sign any contract, agreement, or document on behalf of the business. Her right to sign independently is grounded in company law, which allows sole owners or otherwise of registered companies to act in this capacity. Her registration was processed by clerk Bernt Herman Ört, who followed standard procedures to enter the company in the registry.  
 
 We will translate this into a model in a few steps:
 > 1. TB Accounting Firm AB has a Rule that gives the Director, a Post held by Petronella Malteskog, the Authorisation to individually sign on behalf of her company.
