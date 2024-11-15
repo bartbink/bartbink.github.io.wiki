@@ -135,7 +135,7 @@ The following things are added to Signatory Right an Signatory Rule:
 <!--
 ```
 @startuml
-title Signatory Rights model
+title Full Signatory Rights model (provision signed by registry)
 
 class SignatoryRight {
  name : string
