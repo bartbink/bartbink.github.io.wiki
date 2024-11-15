@@ -1,4 +1,4 @@
-# DRAFT Power of Attorney or Mandate Rulebook DRAFT
+# DRAFT Full Power of Attorney or Mandate Rulebook DRAFT
 
 6th of November 2024
 
@@ -149,7 +149,7 @@ If we would add attributes like start and end date, some other administrative at
 <!--
 ```
 @startuml
-title Full Mandate model
+title Full Mandate model (provision issued by organisation)
 
 class Mandate {
  name : string
