@@ -7,8 +7,8 @@ A phenomenon I see is **universality**, the models that define signatory rights,
 So far I have these pages:
 * [Credential schema](https://github.com/bartbink/bartbink.github.io/wiki/Standard-structure-of-an-EWC-credential)  
 * [First EWC‐UBO version based on Boris](https://github.com/bartbink/bartbink.github.io/wiki/First-EWC%E2%80%90UBO-version-based-on-Boris)  
-* [General Mandate Model](https://github.com/bartbink/bartbink.github.io/wiki/Generalised-Mandate-Model)  
-* [General Mandate Model with restrictions](https://github.com/bartbink/bartbink.github.io/wiki/Generalised-Mandate-Model)  
-* [Mandate chaining](https://github.com/bartbink/bartbink.github.io/wiki/Use-of-Power-of-Attorney)  
+* [General Authorisation Model](https://github.com/bartbink/bartbink.github.io/wiki/Generalised-Mandate-Model)  
+* [General Authorisation Model with restrictions](https://github.com/bartbink/bartbink.github.io/wiki/Generalised-Mandate-Model)  
+* [Authorisation chaining](https://github.com/bartbink/bartbink.github.io/wiki/Use-of-Power-of-Attorney)  
 * [REA Model](https://github.com/bartbink/bartbink.github.io/wiki/REA-model)  
 * [How to model physical objects, activities, processes, and events.](https://github.com/bartbink/bartbink.github.io/wiki/How-to-model-physical-objects,-activities,-processes,-and-events.)  
