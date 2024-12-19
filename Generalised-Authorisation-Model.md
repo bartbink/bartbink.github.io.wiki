@@ -1,21 +1,21 @@
 
 ![!02 MandateKnowledgeMinimalGraph](https://github.com/bartbink/bartbink.github.io/assets/17751851/1b83897a-58d6-4458-9383-4b8564f334fa)
 
-# Generalised Mandate Model
+# Generalised Authorisation Model
 
-The Generalised Mandate Model defines a credential and designed to represent various types of authority, mandates and transferred powers. **Modelling any credential requires all information in the credential to be explicit and unambiguous!** This is arguably the mods important rule for semantic modelling of credentials.
+The Generalised Authorisation Model has the entities to define various types of authorisations, mandates and transferred powers. **Modelling any knowledge requires all information in the model to be explicit and unambiguous!** This is arguably the most important rule for semantic modelling of knowledge.
 
-Modelling the mandate model for stating authority or the transfer of power from one person to another, requires at least three entities: the person transferring the power (Mandator), the person receiving the power (Mandatee), and an entity representing the power itself (Mandate). This model distinguishes between different types of mandates, such as authority, power of attorney, delegation, signatory rights, and others, by further modelling attributes and additional entities.
+Modelling the Authorisation model for stating authority or the transfer of power from one person to another, requires at least three entities: the person transferring the power (Authoriser, Mandator, Principal), the person receiving the power (Authorisee, Mandatee, Agent), and an entity representing the power itself (Authorisation, Mandate, Delegation). This model distinguishes between different types of Authorisation, such as authority, power of attorney, delegation, signatory rights, and others, by further modelling attributes and additional entities.
 
-In the diagram, the Mandator and Mandatee entities represent the individuals involved in the mandate transfer. These roles are always performed by natural persons, not legal entities. A natural person must agree or sign as either the Mandator or Mandatee. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
+In the diagram, the Authoriser and Authorisee entities represent the individuals involved in the Authorisation transfer. These roles are always performed by natural persons, not legal entities. In the case of a legal entity or registered organisation authorises a person, a person who is legal representative must agree or sign. the Authorisation. If a natural person is signing on behalf of a company, they do so in their role or position within that company.
 
-The Mandate entity represents the power or mandate itself. It has at least three mandatory attributes:
-* name: The name or title of the mandate, reflecting its essence.
-* description: A detailed description of the mandate, intended for human interpretation.
-* startDate: The date on which the mandate becomes valid and effective.
+The Authorisation entity represents the power or mandate itself. It has at least three mandatory attributes:
+* name: The name or title of the Authorisation, reflecting its essence.
+* description: A detailed description of the Authorisation, intended for human interpretation.
+* startDate: The date on which the Authorisation becomes valid and effective.
 
-To ensure that the mandate can be processed by a computer system and to clearly identify the target or subject of the mandate, an additional mandatory entity is defined: Domain. The Domain entity can represent a company, for example, in the case of a CEO's mandate.
-These are the minimal entities required for the Generalised Mandate Model:
+To ensure that the Authorisation can be processed by a computer system and to clearly identify the target or subject of the mandate, an additional mandatory entity is defined: Scope. The Scope entity can represent a company, for example, in the case of a CEO's mandate.
+These are the minimal entities required for the Generalised Authorisation Model:
 
 ## Mandator
 - **Purpose**: The party that issues the mandate, stating or granting certain powers to the Mandatee.
