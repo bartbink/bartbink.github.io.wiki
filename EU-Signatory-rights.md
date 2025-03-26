@@ -8,6 +8,7 @@ This model captures the essential governance structure where shareholders or ass
 
 ![image](https://github.com/user-attachments/assets/943e4d3d-249d-43ad-895e-75abcba7029d)
 
+> NOTE: The diagram uses an underscore at the end of some class names to easily read the diagram, Post and Post_ for instance. In reality these classes are the same.
 
 ## Core Classes and Their Purpose
 
