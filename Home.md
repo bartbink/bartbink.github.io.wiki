@@ -5,6 +5,9 @@ As you know, ***half the solution is understanding the problem***. To understand
 A phenomenon I see is **universality**, the models that define signatory rights, PoA, Mandate, Authorisations, etc. behave the same, although the naming of the underlying entities/objects are different.
 
 So far I have these pages:
+* [EU General authorisation model](https://github.com/bartbink/bartbink.github.io/wiki/EU-General-authorisation-model)
+*[EU Signatory rights](https://github.com/bartbink/bartbink.github.io/wiki/EU-Signatory-rights)
+*[EU Digital Power of Attorney](https://github.com/bartbink/bartbink.github.io/wiki/EU-Digital-Power-of-Attorney)
 * [Credential schema](https://github.com/bartbink/bartbink.github.io/wiki/Standard-structure-of-an-EWC-credential)  
 * [First EWC‐UBO version based on Boris](https://github.com/bartbink/bartbink.github.io/wiki/First-EWC%E2%80%90UBO-version-based-on-Boris)  
 * [REA Model](https://github.com/bartbink/bartbink.github.io/wiki/REA-model)  
