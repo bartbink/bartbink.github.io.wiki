@@ -6,9 +6,9 @@ The Power of Attorney (PoA) model is a specialized implementation of the general
 
 The model maintains the core chain-of-authority concept from the general framework while using domain-specific terminology and focusing on the elements most relevant to legal representation. It creates a verifiable chain that allows any claimed authority to be traced back to its legitimate source.
 
-![image](https://github.com/user-attachments/assets/ffe3b32e-ddce-490e-8470-6b64090e6223)
+![image](https://github.com/user-attachments/assets/5bbde741-f3df-419a-a62d-9682d26a5c33)
 
-> NOTE: The diagram uses an underscore at the end of some class names to easily read the diagram, Post and Post_ for instance. In reality these classes are the same.
+> NOTE: The diagram uses an underscore at the end of some class names to easily read the diagram, Title and Title_ for instance. In reality these classes are the same.
 
 ## Model Structure
 
