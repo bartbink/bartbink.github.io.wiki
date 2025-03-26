@@ -6,6 +6,10 @@ The Power of Attorney (PoA) model is a specialized implementation of the general
 
 The model maintains the core chain-of-authority concept from the general framework while using domain-specific terminology and focusing on the elements most relevant to legal representation. It creates a verifiable chain that allows any claimed authority to be traced back to its legitimate source.
 
+![image](https://github.com/user-attachments/assets/ffe3b32e-ddce-490e-8470-6b64090e6223)
+
+> NOTE:
+
 ## Model Structure
 
 The PoA model consists of two connected parts that together form a complete chain of authority:
