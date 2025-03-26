@@ -8,7 +8,7 @@ The model maintains the core chain-of-authority concept from the general framewo
 
 ![image](https://github.com/user-attachments/assets/ffe3b32e-ddce-490e-8470-6b64090e6223)
 
-> NOTE:
+> NOTE: The diagram uses an underscore at the end of some class names to easily read the diagram, Post and Post_ for instance. In reality these classes are the same.
 
 ## Model Structure
 
