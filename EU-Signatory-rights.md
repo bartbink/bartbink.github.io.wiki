@@ -6,6 +6,9 @@ The Signatory Rights model is another specialized implementation of the general 
 
 This model captures the essential governance structure where shareholders or association members (governance rights holders) appoint board members who then have the authority to represent and sign for the company. The model focuses on the core legal and governance aspects, omitting more detailed scope restrictions since these are typically not registered in official business registries.
 
+![image](https://github.com/user-attachments/assets/943e4d3d-249d-43ad-895e-75abcba7029d)
+
+
 ## Core Classes and Their Purpose
 
 ### Legal_entity Class
