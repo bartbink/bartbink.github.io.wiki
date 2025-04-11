@@ -6,6 +6,20 @@ The Signatory Rights model is another specialized implementation of the general 
 
 This model captures the essential governance structure where shareholders or association members (governance rights holders) appoint board members who then have the authority to represent and sign for the company. The model focuses on the core legal and governance aspects, omitting more detailed scope restrictions since these are typically not registered in official business registries.
 
+The following class names have been changed to fit the context:
+
+
+| Authorisation model           | Signatory rights     | Remark.                     |
+|-------------------------------|----------------------|-----------------------------|
+| Registered_organisation (all) | 
+| Authorisation                 |
+| Post_                         |
+| Role_                         |
+| Person_                       |
+| Witness                       |
+
+
+
 ![image](https://github.com/user-attachments/assets/943e4d3d-249d-43ad-895e-75abcba7029d)
 
 > NOTE: The diagram uses an underscore at the end of some class names to easily read the diagram, Post and Post_ for instance. In reality these classes are the same.
