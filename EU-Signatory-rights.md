@@ -17,6 +17,15 @@ The following class names have been changed to fit the context:
 | Role_                         |
 | Person_                       |
 | Witness                       |
+| Assignment_rule |
+| Post |
+| Role                         |
+| Person                       |
+| Scope |
+| Restriction |
+| Financial_restriction |
+| Code_list |
+
 
 
 
