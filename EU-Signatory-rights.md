@@ -12,15 +12,16 @@ The following class names have been changed to fit the context:
 | Authorisation model           | Signatory rights     | Remark.                     |
 |-------------------------------|----------------------|-----------------------------|
 | Registered_organisation (all) | 
-| Authorisation                 |
-| Post_                         |
-| Role_                         |
-| Person_                       |
-| Witness                       |
+| Authorisation |
+| Ground |
+| Post_ |
+| Role_ |
+| Person_ |
+| Witness |
 | Assignment_rule |
 | Post |
-| Role                         |
-| Person                       |
+| Role |
+| Person |
 | Scope |
 | Restriction |
 | Financial_restriction |
