@@ -8,7 +8,7 @@ The model's key strength is its ability to establish and verify complete chains 
 
 This general model serves as the foundation for various context-specific implementations such as signatory rights, mandates, and powers of attorney - each using a subset of the classes and potentially different naming conventions. For example, in a power of attorney context, the Post_ (Assignor) becomes "Principal," Post (Assignee) becomes "Attorney," Authorization becomes "Power of Attorney," and Assignment_rule becomes "Representation rule." Despite these contextual variations in terminology and scope, all these implementations share the same fundamental structure for tracking and verifying delegated authority.
 
-![!02 MandateKnowledgeGraph v0 7](https://github.com/user-attachments/assets/e2a12d3d-9556-45cb-9e09-35dc6f9d5172)
+![General authorisation model](https://github.com/user-attachments/assets/74d32f31-cd66-4222-8358-95b298866388)
 
 > NOTE: The diagram uses an underscore at the end of some class names to easily read the diagram, Post and Post_ for instance. In reality these classes are the same.
 
