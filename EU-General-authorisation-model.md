@@ -74,7 +74,7 @@ This general model serves as the foundation for various context-specific impleme
   - Authorisations affiliation
 - **Significance**: Provides the organisational context for the authorisation framework
 
-### Post Class (Assignee)
+### Membership Class (Assignee)
 - **Purpose**: Represents positions that receive and can exercise authorisations
 - **Key Attributes**:
   - Code and name
@@ -82,7 +82,7 @@ This general model serves as the foundation for various context-specific impleme
   - Organisational affiliation
 - **Significance**: The operational entity that uses the granted authorisations
 
-### Post_ Class (Assignor)
+### Membership_ Class (Assignor)
 - **Purpose**: Represents positions that have the power to grant authorisations
 - **Key Attributes**:
   - Same structure as Post, but represents the "giving" side
