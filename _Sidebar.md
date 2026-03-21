@@ -6,3 +6,4 @@
 [First EWC‐UBO version based on Boris](https://github.com/bartbink/bartbink.github.io/wiki/First-EWC%E2%80%90UBO-version-based-on-Boris)  
 [REA Model](https://github.com/bartbink/bartbink.github.io/wiki/REA-model)  
 [How to model physical objects, activities, processes, and events.](https://github.com/bartbink/bartbink.github.io/wiki/How-to-model-physical-objects,-activities,-processes,-and-events.)  
+[The model is the application](https://github.com/bartbink/bartbink.github.io/wiki/Data%E2%80%90Centric-Model-Driven-Platform-(DCMDP))
